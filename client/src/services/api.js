@@ -1,4 +1,5 @@
-const API_BASE = window.location.port === '5173' ? 'http://' + window.location.hostname + ':4000/api' : '/api';
+const isDev = ['5173', '4173', '3000'].includes(window.location.port);
+const API_BASE = isDev ? 'http://' + window.location.hostname + ':4000/api' : '/api';
 
 export async function getNetworkInfo() {
   try {

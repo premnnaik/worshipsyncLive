@@ -244,7 +244,8 @@ export default function StageView({
       const q = searchQuery.toLowerCase().trim();
       const matchesSearch = 
         !q ||
-        s.title.toLowerCase().includes(q) ||
+        s.title?.toLowerCase().includes(q) ||
+        (s.kannadaTitle && s.kannadaTitle.toLowerCase().includes(q)) ||
         (s.songNumber && String(s.songNumber).includes(q)) ||
         (s.chords && s.chords.toLowerCase().includes(q));
       const matchesType = dropdownTypeFilter === 'ALL' || s.type === dropdownTypeFilter;

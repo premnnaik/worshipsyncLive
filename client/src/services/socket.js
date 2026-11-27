@@ -2,7 +2,8 @@ import { io } from 'socket.io-client';
 
 // In development, Vite proxies /socket.io to http://localhost:4000
 // In production or direct IP access, connect to window.location.origin
-const URL = window.location.port === '5173' ? 'http://' + window.location.hostname + ':4000' : '/';
+const isDev = ['5173', '4173', '3000'].includes(window.location.port);
+const URL = isDev ? 'http://' + window.location.hostname + ':4000' : '/';
 
 export const socket = io(URL, {
   autoConnect: true,

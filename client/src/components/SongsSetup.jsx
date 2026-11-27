@@ -14,8 +14,43 @@ function isMeaningfulTitle(str) {
   if (!str || typeof str !== 'string') return false;
   const s = str.trim();
   if (!s) return false;
-  if (/^(pasted\s*(image|screenshot)|screenshot|img_|image|sheet|picture|photo)/i.test(s)) return false;
+  if (/^(pasted\s*(image|screenshot)|screenshot|whatsapp\s*image|wa\d+|img[-_]|pxl_|dsc_|image|sheet|picture|photo|attached\s*sheet\s*image)/i.test(s)) return false;
   return true;
+}
+
+function compressImageToDataUrl(file, maxDimension = 1400, quality = 0.84) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () => reject(new Error('Failed to read image file'));
+    reader.onload = (event) => {
+      const originalDataUrl = event.target?.result;
+      if (!originalDataUrl) return reject(new Error('Empty image data'));
+
+      const img = new Image();
+      img.onerror = () => resolve(originalDataUrl);
+      img.onload = () => {
+        const { width, height } = img;
+        if (width <= maxDimension && height <= maxDimension && originalDataUrl.length < 350000) {
+          return resolve(originalDataUrl);
+        }
+        const scale = Math.min(1, maxDimension / Math.max(width, height));
+        const targetW = Math.max(1, Math.round(width * scale));
+        const targetH = Math.max(1, Math.round(height * scale));
+        const canvas = document.createElement('canvas');
+        canvas.width = targetW;
+        canvas.height = targetH;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return resolve(originalDataUrl);
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, targetW, targetH);
+        ctx.drawImage(img, 0, 0, targetW, targetH);
+        const compressed = canvas.toDataURL('image/jpeg', quality);
+        resolve(compressed.length < originalDataUrl.length ? compressed : originalDataUrl);
+      };
+      img.src = originalDataUrl;
+    };
+    reader.readAsDataURL(file);
+  });
 }
 
 function extractFirstWords(text, maxWords = 3) {
@@ -27,7 +62,7 @@ function extractFirstWords(text, maxWords = 3) {
     if (isChordLine(line)) continue;
     if (line.startsWith('[') && line.endsWith(']')) continue;
     const cleaned = line
-      .replace(/^\d+[\.\)]\s*/, '')
+      .replace(/^\d+[.)]\s*/, '')
       .replace(/\s*\|\|\s*\d+/, '')
       .replace(/\s*-\s*\d+/, '')
       .replace(/[,.;:!?]+$/, '')
@@ -42,6 +77,8 @@ function extractFirstWords(text, maxWords = 3) {
 export default function SongsSetup({ onBack }) {
   const [songs, setSongs] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState('');
+  const [formError, setFormError] = useState('');
   const [search, setSearch] = useState('');
   const [filterType, setFilterType] = useState('ALL');
   const [editingSong, setEditingSong] = useState(null);
@@ -75,6 +112,20 @@ export default function SongsSetup({ onBack }) {
   const tapTimesRef = useRef([]);
   const fileInputRef = useRef(null);
 
+  const fetchSongsList = async () => {
+    setLoading(true);
+    setLoadError('');
+    try {
+      const data = await getSongs();
+      setSongs(Array.isArray(data) ? data : []);
+    } catch (err) {
+      console.error(err);
+      setLoadError(err.message || 'Could not reach song server. Make sure the server is running.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
   useEffect(() => {
     fetchSongsList();
 
@@ -91,6 +142,18 @@ export default function SongsSetup({ onBack }) {
     };
   }, []);
 
+  const attachImageFile = async (file, displayName) => {
+    try {
+      const dataUrl = await compressImageToDataUrl(file);
+      setLyricsImage(dataUrl);
+      setImageFileName(displayName || file.name || 'Attached Sheet Image');
+      setLyricsTab('image');
+      setFormError('');
+    } catch (err) {
+      setFormError('Could not load image: ' + err.message);
+    }
+  };
+
   // Global clipboard paste listener so user can press Ctrl+V anywhere in the form to paste a screenshot/image
   useEffect(() => {
     if (!isFormOpen) return;
@@ -104,13 +167,7 @@ export default function SongsSetup({ onBack }) {
           const file = item.getAsFile();
           if (file) {
             e.preventDefault();
-            const reader = new FileReader();
-            reader.onload = (event) => {
-              setLyricsImage(event.target.result);
-              setImageFileName('Attached Sheet Image');
-              setLyricsTab('image');
-            };
-            reader.readAsDataURL(file);
+            attachImageFile(file, 'Attached Sheet Image');
             return;
           }
         }
@@ -120,18 +177,6 @@ export default function SongsSetup({ onBack }) {
     window.addEventListener('paste', handleWindowPaste);
     return () => window.removeEventListener('paste', handleWindowPaste);
   }, [isFormOpen]);
-
-  const fetchSongsList = async () => {
-    setLoading(true);
-    try {
-      const data = await getSongs();
-      setSongs(data);
-    } catch (err) {
-      console.error(err);
-    } finally {
-      setLoading(false);
-    }
-  };
 
   const resetForm = () => {
     setCustomTitle('');
@@ -147,6 +192,7 @@ export default function SongsSetup({ onBack }) {
     setEnglishLyrics('');
     setLyricsImage(null);
     setImageFileName('');
+    setFormError('');
     setEditingSong(null);
     setIsFormOpen(false);
   };
@@ -194,7 +240,7 @@ export default function SongsSetup({ onBack }) {
     if (!window.confirm('Delete this song from library?')) return;
     try {
       await deleteSong(id);
-      setSongs(songs.filter(s => s.id !== id));
+      setSongs(prev => prev.filter(s => s.id !== id));
     } catch (err) {
       alert('Failed to delete song: ' + err.message);
     }
@@ -205,17 +251,12 @@ export default function SongsSetup({ onBack }) {
     if (!file) return;
 
     if (!file.type.startsWith('image/')) {
-      alert('Please select an image file (PNG, JPG, WebP).');
+      setFormError('Please select an image file (PNG, JPG, WebP).');
       return;
     }
 
-    setImageFileName(file.name);
-    const reader = new FileReader();
-    reader.onload = (event) => {
-      setLyricsImage(event.target.result);
-      setLyricsTab('image');
-    };
-    reader.readAsDataURL(file);
+    attachImageFile(file, file.name);
+    e.target.value = '';
   };
 
   // Drag and drop image file handler
@@ -223,13 +264,7 @@ export default function SongsSetup({ onBack }) {
     e.preventDefault();
     const file = e.dataTransfer?.files?.[0];
     if (file && file.type.startsWith('image/')) {
-      setImageFileName(file.name);
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        setLyricsImage(event.target.result);
-        setLyricsTab('image');
-      };
-      reader.readAsDataURL(file);
+      attachImageFile(file, file.name);
     }
   };
 
@@ -237,7 +272,7 @@ export default function SongsSetup({ onBack }) {
   const handlePasteFromClipboardBtn = async () => {
     try {
       if (!navigator.clipboard?.read) {
-        alert('Please press Ctrl+V on your keyboard to paste the screenshot image.');
+        setFormError('Please press Ctrl+V on your keyboard to paste the screenshot image.');
         return;
       }
       const clipboardItems = await navigator.clipboard.read();
@@ -245,19 +280,13 @@ export default function SongsSetup({ onBack }) {
         const imageType = item.types.find(t => t.startsWith('image/'));
         if (imageType) {
           const blob = await item.getType(imageType);
-          const reader = new FileReader();
-          reader.onload = (event) => {
-            setLyricsImage(event.target.result);
-            setImageFileName('Attached Sheet Image');
-            setLyricsTab('image');
-          };
-          reader.readAsDataURL(blob);
+          await attachImageFile(blob, 'Attached Sheet Image');
           return;
         }
       }
-      alert('No screenshot or image found in clipboard. Copy an image first, then tap Paste.');
-    } catch (err) {
-      alert('Clipboard access denied or unsupported on this browser. Please press Ctrl+V on keyboard to paste.');
+      setFormError('No screenshot or image found in clipboard. Copy an image first, then tap Paste.');
+    } catch {
+      setFormError('Clipboard access denied on this browser. Please press Ctrl+V on keyboard or use Browse Files.');
     }
   };
 
@@ -304,24 +333,31 @@ export default function SongsSetup({ onBack }) {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setFormError('');
+
+    const custom = customTitle.trim();
+    const trimmedK = kannadaLyrics.trim();
+    const trimmedE = englishLyrics.trim();
+
+    if (!custom && !trimmedK && !trimmedE && !lyricsImage) {
+      setFormError('Please enter a song name, paste lyrics, or attach a sheet image.');
+      return;
+    }
 
     // Auto-detect names from first 3 words of lyrics, custom title, or song number
-    const autoK = extractFirstWords(kannadaLyrics, 3);
-    const autoE = extractFirstWords(englishLyrics, 3);
-    const custom = customTitle.trim();
+    const autoK = extractFirstWords(trimmedK, 3);
+    const autoE = extractFirstWords(trimmedE, 3);
     const curSongNum = songNumber.trim();
     const defaultName = curSongNum ? `Song #${curSongNum}` : `Song ${songs.length + 1}`;
     const cleanImgTitle = isMeaningfulTitle(imageFileName ? imageFileName.replace(/\.[^/.]+$/, '').trim() : '')
       ? imageFileName.replace(/\.[^/.]+$/, '').trim()
       : '';
 
-    // Primary Kannada title:
+    // Primary Kannada title (only set for Kannada songs or when Kannada lyrics exist):
     const finalKannadaTitle = (
-      custom ||
-      autoK ||
-      autoE ||
-      cleanImgTitle ||
-      (category === 'kannada' ? defaultName : '')
+      category === 'kannada'
+        ? (custom || autoK || autoE || cleanImgTitle || defaultName)
+        : autoK
     ).trim();
 
     // Primary title (ALWAYS guaranteed to be non-empty so saving never fails):
@@ -335,11 +371,11 @@ export default function SongsSetup({ onBack }) {
     ).trim() || defaultName;
 
     setSaving(true);
-    const primaryLyrics = category === 'kannada' ? (kannadaLyrics.trim() || englishLyrics.trim()) : (englishLyrics.trim() || kannadaLyrics.trim());
+    const primaryLyrics = category === 'kannada' ? (trimmedK || trimmedE) : (trimmedE || trimmedK);
     
     const payload = {
       title: finalTitle,
-      kannadaTitle: finalKannadaTitle || finalTitle,
+      kannadaTitle: finalKannadaTitle,
       songNumber: curSongNum,
       category,
       type,
@@ -347,8 +383,8 @@ export default function SongsSetup({ onBack }) {
       styleNumber: styleNumber.trim(),
       chords: chords.trim() || 'Em',
       originalKey: chords.trim() || 'Em',
-      kannadaLyrics: kannadaLyrics.trim(),
-      englishLyrics: englishLyrics.trim(),
+      kannadaLyrics: trimmedK,
+      englishLyrics: trimmedE,
       lyricsText: primaryLyrics,
       lyricsImage: lyricsImage || null
     };
@@ -356,14 +392,14 @@ export default function SongsSetup({ onBack }) {
     try {
       if (editingSong) {
         const updated = await updateSong(editingSong.id, payload);
-        setSongs(songs.map(s => s.id === updated.id ? updated : s));
+        setSongs(prev => prev.map(s => s.id === updated.id ? updated : s));
       } else {
         const created = await createSong(payload);
-        setSongs([created, ...songs]);
+        setSongs(prev => [created, ...prev.filter(s => s.id !== created.id)]);
       }
       resetForm();
     } catch (err) {
-      alert('Error saving song: ' + err.message);
+      setFormError('Error saving song: ' + (err.message || 'Check server connection'));
     } finally {
       setSaving(false);
     }
@@ -501,6 +537,17 @@ export default function SongsSetup({ onBack }) {
         {/* Songs List */}
         {loading ? (
           <div className="py-20 text-center text-slate-500 text-xs">Loading library...</div>
+        ) : loadError ? (
+          <div className="py-16 text-center space-y-3">
+            <p className="text-xs text-rose-400 font-semibold">{loadError}</p>
+            <button
+              type="button"
+              onClick={fetchSongsList}
+              className="px-4 py-2 rounded-xl bg-slate-800 border border-white/10 text-xs font-bold text-white active-press"
+            >
+              Retry
+            </button>
+          </div>
         ) : filteredSongs.length === 0 ? (
           <div className="py-16 text-center text-slate-500">
             <Music className="w-10 h-10 mx-auto text-slate-600 mb-2" />
@@ -905,13 +952,14 @@ export default function SongsSetup({ onBack }) {
           onDrop={handleDropImage}
           onDragOver={(e) => e.preventDefault()}
         >
-          <div className="max-w-md mx-auto w-full my-auto py-4">
+          <div className="max-w-md mx-auto w-full py-4">
             <div className="flex items-center justify-between mb-4 pb-2 border-b border-white/10">
               <h2 className="text-lg font-black text-white flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-indigo-400" />
                 {editingSong ? 'Edit Song' : 'Add New Song'}
               </h2>
               <button
+                type="button"
                 onClick={resetForm}
                 className="p-1.5 rounded-lg bg-slate-900 text-slate-400 hover:text-white"
               >
@@ -1236,14 +1284,8 @@ export default function SongsSetup({ onBack }) {
                             placeholder="e.g. ಎಂದೂ ಆನಂದ ನನ್ನೇಸು"
                             value={customTitle}
                             onChange={(e) => {
-                              const val = e.target.value;
-                              setCustomTitle(val);
+                              setCustomTitle(e.target.value);
                               setIsAutoTitle(false);
-                              if (category === 'kannada' && !kannadaLyrics) {
-                                setKannadaLyrics(val);
-                              } else if (!englishLyrics) {
-                                setEnglishLyrics(val);
-                              }
                             }}
                             className="w-full px-3 py-2 rounded-xl glass-input text-white text-xs outline-none font-bold border border-cyan-500/40"
                           />
@@ -1286,6 +1328,12 @@ export default function SongsSetup({ onBack }) {
                   </div>
                 )}
               </div>
+
+              {formError && (
+                <div className="p-2.5 rounded-xl bg-rose-500/15 border border-rose-500/30 text-rose-300 text-xs font-semibold">
+                  {formError}
+                </div>
+              )}
 
               {/* Action Buttons */}
               <div className="pt-2 flex items-center gap-2">

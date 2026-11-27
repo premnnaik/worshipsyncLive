@@ -36,18 +36,15 @@ function sortSongsKannadaFirst(songsList) {
   });
 }
 
-function loadSongs() {
+function runInitialSeedMerge() {
   try {
     if (!fs.existsSync(SONGS_FILE)) {
       if (defaultSeedSongs.length > 0) {
         fs.writeFileSync(SONGS_FILE, JSON.stringify(defaultSeedSongs, null, 2), 'utf-8');
       }
-      return sortSongsKannadaFirst(defaultSeedSongs);
+      return;
     }
-    const data = fs.readFileSync(SONGS_FILE, 'utf-8');
-    const parsed = JSON.parse(data);
-
-    // Auto-merge: If disk file has fewer songs than our 50-song seed file, merge missing songs
+    const parsed = JSON.parse(fs.readFileSync(SONGS_FILE, 'utf-8'));
     if (Array.isArray(parsed) && Array.isArray(defaultSeedSongs) && defaultSeedSongs.length > 0) {
       const existingIds = new Set(parsed.map(s => s.id));
       let merged = false;
@@ -63,7 +60,21 @@ function loadSongs() {
         fs.writeFileSync(SONGS_FILE, JSON.stringify(parsed, null, 2), 'utf-8');
       }
     }
-    return sortSongsKannadaFirst(parsed);
+  } catch (err) {
+    console.error('Error during initial seed merge:', err);
+  }
+}
+
+runInitialSeedMerge();
+
+function loadSongs() {
+  try {
+    if (!fs.existsSync(SONGS_FILE)) {
+      return sortSongsKannadaFirst(defaultSeedSongs);
+    }
+    const data = fs.readFileSync(SONGS_FILE, 'utf-8');
+    const parsed = JSON.parse(data);
+    return sortSongsKannadaFirst(Array.isArray(parsed) ? parsed : []);
   } catch (err) {
     console.error('Error loading songs:', err);
     return sortSongsKannadaFirst(defaultSeedSongs);
@@ -156,7 +167,7 @@ function isMeaningfulTitle(str) {
   if (!str || typeof str !== 'string') return false;
   const s = str.trim();
   if (!s) return false;
-  if (/^(pasted\s*(image|screenshot)|screenshot|img_|image|sheet|picture|photo)/i.test(s)) return false;
+  if (/^(pasted\s*(image|screenshot)|screenshot|whatsapp\s*image|wa\d+|img[-_]|pxl_|dsc_|image|sheet|picture|photo|attached\s*sheet\s*image)/i.test(s)) return false;
   return true;
 }
 
