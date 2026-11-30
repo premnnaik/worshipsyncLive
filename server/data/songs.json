@@ -1,22 +1,5 @@
 [
   {
-    "id": "song-saadhyavu-ella-saadhyavu",
-    "songNumber": "",
-    "title": "Saadhyavu Ella Saadhyavu",
-    "kannadaTitle": "ಸಾಧ್ಯವು ಎಲ್ಲಾ ಸಾಧ್ಯವು",
-    "type": "Praise",
-    "tempo": 96,
-    "styleNumber": "54",
-    "chords": "D",
-    "originalKey": "D",
-    "category": "kannada",
-    "lyricsImage": null,
-    "kannadaLyrics": "D               F#m\nಸಾಧ್ಯವು ಎಲ್ಲಾ ಸಾಧ್ಯವು\nG        D    Em\nನಿನ್ನಿಂದ ಎಲ್ಲಾ ಸಾಧ್ಯ\nA\nಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\n       G             D\nನಿನ್ನಿಂದ್ ಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\n\n   D           G\n1. ಸಮುದ್ರ ನಿನ್ನ ಕಂಡು\nA          D\nಹೆದರಿ ಓಡಿತಯ್ಯಾ\nBm             Em\nಯೋರ್ದಾನ್ ನಿನ್ನ ಕಂಡು\nA       A7       D\nಹಿಂಜಾರಿ ಹೋಯಿತಯ್ಯಾ\n\n   D              G\n2. ಕಡಲ ಮೇಲೆ ನಡೆದೆ ಎಲ್ಲಾ\nA             D\nಬಿರುಗಾಳಿ ಅಡಗಿಸಿದೆ\nBm         Em\nಸೈತನನ ಜಜ್ಜಿರುವೇ\nA     A7   D\nಸರ್ವ ಶಕ್ತ ನೀನೆ\n\n   D           G\n3. ಸತ್ತು ಎದ್ದೆಯಲ್ಲಾ\nA          D\nಮರಣವ ಗೆದ್ದೆಯಲ್ಲಾ\nBm            Em\nಮತ್ತೆ ನೀ ಬರುವೆಯಲ್ಲಾ\nA       A7       D\nರೂಪಾಂತರ ತರುವೆಯಲ್ಲಾ\n\n   D              G\n4. ನಿನ್ ನಾಮ್ ಎತ್ತಿದರೆ\nA          D\nಸೈತಾನ ಓಡುವನು\n       Bm            Em\nನಿನ್ ನಾಮದಿ ಕೈ ಚಾಚಲು\nA       A7     D\nರೋಗವು ನೀಗುವದು",
-    "englishLyrics": "D               F#m\nSaadhyavu ella saadhyavu\nG        D    Em\nNinninda ella saadhya\nA\nAsaadhyavu ondoo illa\n       G             D\nNinnind asaadhyavu ondoo illa\n\n   D           G\n1. Samudra ninna kandu\nA          D\nHedari oditayyaa\nBm             Em\nYordaan ninna kandu\nA       A7       D\nHinjaari hoyitayyaa\n\n   D              G\n2. Kadala mele nadede ellaa\nA             D\nBirugaali adagiside\nBm         Em\nSaitanana jajjiruve\nA     A7   D\nSarva shakta neene\n\n   D           G\n3. Sattu eddeyallaa\nA          D\nMaranava geddeyallaa\nBm            Em\nMatte nee baruveyallaa\nA       A7       D\nRoopaantara taruveyallaa\n\n   D              G\n4. Nin naam ettidare\nA          D\nSaitaana oduvanu\n       Bm            Em\nNin naamadi kai chaachalu\nA       A7     D\nRogavu neeguvadu",
-    "lyricsText": "ಸಾಧ್ಯವು ಎಲ್ಲಾ ಸಾಧ್ಯವು\nನಿನ್ನಿಂದ ಎಲ್ಲಾ ಸಾಧ್ಯ\nಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\nನಿನ್ನಿಂದ್ ಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\n\n1. ಸಮುದ್ರ ನಿನ್ನ ಕಂಡು\nಹೆದರಿ ಓಡಿತಯ್ಯಾ\nಯೋರ್ದಾನ್ ನಿನ್ನ ಕಂಡು\nಹಿಂಜಾರಿ ಹೋಯಿತಯ್ಯಾ\n\n2. ಕಡಲ ಮೇಲೆ ನಡೆದೆ ಎಲ್ಲಾ\nಬಿರುಗಾಳಿ ಅಡಗಿಸಿದೆ\nಸೈತನನ ಜಜ್ಜಿರುವೇ\nಸರ್ವ ಶಕ್ತ ನೀನೆ\n\n3. ಸತ್ತು ಎದ್ದೆಯಲ್ಲಾ\nಮರಣವ ಗೆದ್ದೆಯಲ್ಲಾ\nಮತ್ತೆ ನೀ ಬರುವೆಯಲ್ಲಾ\nರೂಪಾಂತರ ತರುವೆಯಲ್ಲಾ\n\n4. ನಿನ್ ನಾಮ್ ಎತ್ತಿದರೆ\nಸೈತಾನ ಓಡುವನು\nನಿನ್ ನಾಮದಿ ಕೈ ಚಾಚಲು\nರೋಗವು ನೀಗುವದು",
-    "createdAt": "2026-11-30T17:57:22.538Z"
-  },
-  {
     "id": "song-aananda-paramananda",
     "songNumber": "303",
     "title": "Aananda Paramaananda Kristanalliruvude",
@@ -139,12 +122,12 @@
   },
   {
     "id": "song-appa-appa-yesappa-neene",
-    "songNumber": "",
+    "songNumber": "2108",
     "title": "Appa Appa Yesappa Neene",
     "kannadaTitle": "ಅಪ್ಪಾ ಅಪ್ಪಾ ಯೇಸಪ್ಪ",
     "type": "Worship",
     "tempo": 68,
-    "styleNumber": "42",
+    "styleNumber": "223",
     "chords": "C",
     "originalKey": "C",
     "category": "kannada",
@@ -152,7 +135,8 @@
     "createdAt": "2026-11-27T13:56:04.439Z",
     "kannadaLyrics": "C\nಅಪ್ಪಾ ಅಪ್ಪಾ ಯೇಸಪ್ಪ\n             G\nನೀನೇ ನನ್ನ ಸರ್ವಸ್ವ\n    G\nನಾನು ನಿನ್ನನ್ನು ಬಿಟ್ಟು\n    F        C\nಏನೂ ಮಾಡಲಾರೆನು\n\n  C\n1. ನನ್ನ ನಡೆಯಿಂದಾಗಲಿ\n   Em\nನನ್ನ ನುಡಿಯಿಂದಾಗಲಿ\n    Am          A          Dm\nನಿನ್ನ ನಾಮವೊಂದೇ ಮಹಿಮೆ ಹೊಂದಲಿ||\n   F\nನನ್ನ ಸರ್ವಾಂಗಗಳು\n    G        C\nನಿನ್ನ ಸ್ತುತಿ ಮಾಡಲಿ\n\n  C              Em\n2. ಸರ್ವ ಸೃಷ್ಟಿಗೆ ನೀನು ಯಜಮಾನನು\nAm           A      Dm\nಸರ್ವ ಲೋಕವು ನಿನಗೆ ಅಡ್ಡ ಬೀಳಲಿ||\n   F             G       C\nಸರ್ವ ಜನರು ನಿನ್ನಲ್ಲಿ ಬಂದು ಸೇರಲಿ\n\n  C\n3. ಯೇಸು ನಾನು ನಿಮ್ಮಲ್ಲಿ\n   Em\nನಿಮ್ಮ ವಾಕ್ಯ ನನ್ನಲ್ಲಿ\n    Am         A        Dm\nನಮ್ಮ ಪ್ರಾರ್ಥನೆಯಲಿ ನನಗೆ ಜಯ ಸಿಗಲಿ||\n   F\nನಾನು ನಿಮ್ಮಲ್ಲಿ ಇದ್ದು\n   G         C\nಬಹಳ ಫಲವ ಕೊಡುವೆನು",
     "englishLyrics": "C\nAppa Appa Yesappa\n             G\nNeene nanna sarvaswa\n    G\nNaanu ninnannu bittu\n    F        C\nEnoo maadalaarenu\n\n  C\n1. Nanna nadeyindaagali\n   Em\nNanna nudiyindaagali\n    Am          A          Dm\nNinna naamavonde mahime hondali||\n   F\nNanna sarvaangagalu\n    G        C\nNinna stuti maadali\n\n  C              Em\n2. Sarva srushtige neenu yajamaananu\nAm           A      Dm\nSarva lokavu ninage adda beelali||\n   F             G       C\nSarva janaru ninnalli bandu serali\n\n  C\n3. Yesu naanu nimmalli\n   Em\nNimma vaakya nannalli\n    Am         A        Dm\nNamma praarthaneyali nanage jaya sigali||\n   F\nNaanu nimmalli iddu\n   G         C\nBahala phalava koduvenu",
-    "lyricsText": "C\nಅಪ್ಪಾ ಅಪ್ಪಾ ಯೇಸಪ್ಪ\n             G\nನೀನೇ ನನ್ನ ಸರ್ವಸ್ವ"
+    "lyricsText": "C\nಅಪ್ಪಾ ಅಪ್ಪಾ ಯೇಸಪ್ಪ\n             G\nನೀನೇ ನನ್ನ ಸರ್ವಸ್ವ\n    G\nನಾನು ನಿನ್ನನ್ನು ಬಿಟ್ಟು\n    F        C\nಏನೂ ಮಾಡಲಾರೆನು\n\n  C\n1. ನನ್ನ ನಡೆಯಿಂದಾಗಲಿ\n   Em\nನನ್ನ ನುಡಿಯಿಂದಾಗಲಿ\n    Am          A          Dm\nನಿನ್ನ ನಾಮವೊಂದೇ ಮಹಿಮೆ ಹೊಂದಲಿ||\n   F\nನನ್ನ ಸರ್ವಾಂಗಗಳು\n    G        C\nನಿನ್ನ ಸ್ತುತಿ ಮಾಡಲಿ\n\n  C              Em\n2. ಸರ್ವ ಸೃಷ್ಟಿಗೆ ನೀನು ಯಜಮಾನನು\nAm           A      Dm\nಸರ್ವ ಲೋಕವು ನಿನಗೆ ಅಡ್ಡ ಬೀಳಲಿ||\n   F             G       C\nಸರ್ವ ಜನರು ನಿನ್ನಲ್ಲಿ ಬಂದು ಸೇರಲಿ\n\n  C\n3. ಯೇಸು ನಾನು ನಿಮ್ಮಲ್ಲಿ\n   Em\nನಿಮ್ಮ ವಾಕ್ಯ ನನ್ನಲ್ಲಿ\n    Am         A        Dm\nನಮ್ಮ ಪ್ರಾರ್ಥನೆಯಲಿ ನನಗೆ ಜಯ ಸಿಗಲಿ||\n   F\nನಾನು ನಿಮ್ಮಲ್ಲಿ ಇದ್ದು\n   G         C\nಬಹಳ ಫಲವ ಕೊಡುವೆನು",
+    "updatedAt": "2026-11-30T18:08:33.924Z"
   },
   {
     "id": "song-appa-naa-ninna-kaanuve-793",
@@ -162,14 +146,15 @@
     "type": "Worship",
     "tempo": 68,
     "styleNumber": "46",
-    "chords": "C",
+    "chords": "E",
     "originalKey": "C",
     "category": "kannada",
     "lyricsImage": null,
     "createdAt": "2026-11-19T17:58:32.766Z",
     "kannadaLyrics": "C                   F\nಅಪ್ಪಾ ನಾ ನಿನ್ನ ಕಾಣುವೆ\nG                   C\nತಂದೆ ನಾ ನಿನ್ನ ಸ್ತುತಿಸುವೆ ||2\nC                   F\nತಂದೆಯು ನೀನೆ ತಾಯಿಯು ನೀನೆ\nG                   C\nನಾ ನಿನ್ನ ಕಂದನಲ್ಲೋ ||2\n\nC                   F\n1. ಮಾರ್ಗವು ನೀನೆ ಸತ್ಯವು ನೀನೆ\nG                   C\nನೀ ನನ್ನ ಜೀವವಲ್ಲೋ ||2\nC                   F\nಅಪ್ಪಾ ನಾ ನಿನ್ನ ಕಾಣುವೆ\nG                   C\nತಂದೆ ನಾ ನಿನ್ನ ಸ್ತುತಿಸುವೆ ||2\n\nC                   F\n2. ಒಳ್ಳೆ ಕುರುಬನು ನೀನಲ್ಲವೋ\nG                   C\nನಾ ನಿನ್ನ ಕುರಿಮರಿಯು ||2\nC                   F\nಜೀವ ಜಲದ ಬುಗ್ಗೆಯು ನೀನೆ\nG                   C\nನಿನ್ನಲ್ಲಿ ದಾಹಗೊಂಡೆ ||2\n\nC                   F\n3. ಕತ್ತಲೆಯಲ್ಲಿ ಬೆಳಕು ನೀನೆ\nG                   C\nಬೆಳಕಾಗಿ ಮುನ್ನಡೆಸು ||2\nC                   F\nಅಪ್ಪಾ ನಾ ನಿನ್ನ ಕಾಣುವೆ\nG                   C\nತಂದೆ ನಾ ನಿನ್ನ ಸ್ತುತಿಸುವೆ ||2",
     "englishLyrics": "C                   F\nAppa naa ninna kaanuve\nG                   C\nThande naa ninna sthuthisuve ||2\nC                   F\nThandeyu neene thayiyu neene\nG                   C\nNaa ninna kandanallo ||2\n\nC                   F\n1. Margavu neene sathyavu neene\nG                   C\nNeenenna jeevavallo ||2\nC                   F\nAppa naa ninna kaanuve\nG                   C\nThande naa ninna sthuthisuve ||2\n\nC                   F\n2. Olle kurubanu neenallavo\nG                   C\nNaa ninna kurimariyu ||2\nC                   F\nJeeva jalada buggeyu neene\nG                   C\nNinnalli dahagonde ||2\n\nC                   F\n3. Kattaleyalli belaku neene\nG                   C\nBelakaagi munnadesu ||2\nC                   F\nAppa naa ninna kaanuve\nG                   C\nThande naa ninna sthuthisuve ||2",
-    "lyricsText": "C                   F\nಅಪ್ಪಾ ನಾ ನಿನ್ನ ಕಾಣುವೆ\nG                   C\nತಂದೆ ನಾ ನಿನ್ನ ಸ್ತುತಿಸುವೆ"
+    "lyricsText": "C                   F\nಅಪ್ಪಾ ನಾ ನಿನ್ನ ಕಾಣುವೆ\nG                   C\nತಂದೆ ನಾ ನಿನ್ನ ಸ್ತುತಿಸುವೆ",
+    "updatedAt": "2026-11-30T18:09:16.700Z"
   },
   {
     "id": "song-appa-nin-karadalli-4038",
@@ -179,14 +164,15 @@
     "type": "Worship",
     "tempo": 70,
     "styleNumber": "42",
-    "chords": "F",
-    "originalKey": "F",
+    "chords": "E",
+    "originalKey": "E",
     "category": "kannada",
     "lyricsImage": null,
     "createdAt": "2026-11-19T17:58:32.766Z",
-    "kannadaLyrics": "F\nಅಪ್ಪಾ ನಿನ್ ಕರದಲ್ಲಿ ನಾನು\nGm           F\nಜೇಡಿ ಮಣ್ಣಾಗಿರುವಾಗ ||2\nDm           C\nಆ ಜೇಡಿ ಮಣ್ಣಲ್ಲಿ ನೀನು\nGm           F\nಒಳ್ಳೆ ಪಾತ್ರೆಯ ಮಾಡಿರುವೆ ಅಯ್ಯಾ ||2\n\nF            Bb\nನನ್ನ ಕರಗಳ ತಟ್ಟಿ ತಟ್ಟಿ ಆರಾಧಿಪೆ\nGm           C            F\nಆರಾಧಿಪೆ ನಿನ್ನನ್ನಾರಾಧಿಪೆ ||2\nF            Bb\nಆರಾಧನೆ ನನ್ ಯೇಸಯ್ಯಾ\nGm           C            F\nಕೊಂಡಾಡುವೆ ನನ್ ಯೇಸಯ್ಯಾ -2\n\nF            Gm          C           F\n1. ಕಟ್ಟಲ್ಪಟ್ಟ ಕತ್ತೆಯಾದ ನನ್ನ ಬಿಡಿಸಿ ಕರೆದಿರುವೆ ನೀನು ||2\nDm           Gm          C           F\nನಿನ್ನನ್ನು ಹೊತ್ತು ಸಾಗುವಂತೆ ನನ್ನನ್ನು ಉಪಯೋಗಿಸಿರುವೆ ||2\n\nF            Gm          C           F\n2. ತಪ್ಪಿ ಹೋದ ಮಗನಂತಿದ್ದೆ ಎಲ್ಲವನ್ನೂ ಕಳೆದುಕೊಂಡು ಬಂದೆ ||2\nDm           Gm          C           F\nನನ್ನೆಲ್ಲಾ ತಪ್ಪುಗಳ ಕ್ಷಮಿಸಿ ಮತ್ತೆ ಮಗನ ಸ್ಥಾನವನ್ನೆ ಕೊಟ್ಟೆ ||2",
-    "englishLyrics": "F\nAppa nin karadalli nanu\nGm           F\njedi mannagiruvaga ||2\nDm           C\nAa jedi mannalli ninu\nGm           F\nolle paatreya madiruve ayya ||2\n\nF            Bb\nNanna karagala thatti thatti araadhipe\nGm           C            F\naraadhipe ninnannaradhipe ||2\nF            Bb\nAraadhane nan Yesayya\nGm           C            F\nkondaduve nan Yesayya -2\n\nF            Gm          C           F\n1. Kattalpatta kattheyada nanna bidisi karediruve nee ||2\nDm           Gm          C           F\nNinnannu hotthu saaguvanthe nannannu upayogisiruve ||2\n\nF            Gm          C           F\n2. Thappi hoda magananthidde yellavannu kaledukondu bande ||2\nDm           Gm          C           F\nNannella tappugala kshamisi matthe magana sthanavanne kotte ||2",
-    "lyricsText": "F\nಅಪ್ಪಾ ನಿನ್ ಕರದಲ್ಲಿ ನಾನು\nGm           F\nಜೇಡಿ ಮಣ್ಣಾಗಿರುವಾಗ"
+    "kannadaLyrics": "E            C#m    B\nಅಪ್ಪಾ ನಿನ್ ಕರದಲ್ಲಿ ನಾನು\nF#m          E\nಜೇಡಿ ಮಣ್ಣಾಗಿರುವಾಗ\n     C#m        B\nಆ ಜೇಡಿ ಮಣ್ಣಲ್ಲಿ ನೀನು\n      F#m          E\nಒಳ್ಳೆ ಪಾತ್ರೆಯ ಮಾಡಿರುವೇ ಅಯ್ಯಾ ] 2\n\n     E               A\nನನ್ನ ಕರಗಳ ತಟ್ಟಿ ತಟ್ಟಿ ಆರಾಧಿಪೆ\nF#m          B       E\nಆರಾಧಿಪೆ ನಿನ್ನನ್ನಾರಾಧಿಪೆ || 2\n\nE             A\nಆರಾಧನೆ ನನ್ ಯೇಸಯ್ಯಾ\nF#m          B       E\nಕೊಂಡಾಡುವೆ ನನ್ ಯೇಸಯ್ಯಾ\nE             A\nಆರಾಧನೆ ನನ್ ಯೇಸಯ್ಯಾ\nF#m          B       E\nಕುಣಿದಾಡುವೆ ನನ್ ಯೇಸಯ್ಯಾ\n\n   E             F#m\n1. ಕಟ್ಟಲ್ಪಟ್ಟ ಕತ್ತೆಯಾದ ನನ್ನ\nB             E\nಬಿಡಿಸಿ ಕರೆದಿರುವೆ ನೀ\nC#m              F#m\nನಿನ್ನನ್ನು ಹೊತ್ತು ಸಾಗುವಂತೆ\nB             E\nನನ್ನನ್ನು ಉಪಯೋಗಿಸಿರುವೆ ] 2\n\n   E                F#m\n2. ತಪ್ಪಿ ಹೋದ ಮಗನಂತಿದ್ದೆ\nB                   E\nಎಲ್ಲವನ್ನೂ ಕಳೆದುಕೊಂಡು ಬಂದೆ\nC#m             F#m\nನನ್ನೆಲ್ಲಾ ತಪ್ಪುಗಳ ಕ್ಷಮಿಸಿ\nB                   E\nಮತ್ತೆ ಮಗನ ಸ್ಥಾನವನ್ನೇ ಕೊಟ್ಟೆ ] 2",
+    "englishLyrics": "E            C#m    B\nAppa nin karadalli naanu\nF#m          E\nJedi mannaagiruvaga\n     C#m        B\nAa jedi mannalli neenu\n      F#m          E\nOlle paatreya maadiruve ayyaa ] 2\n\n     E               A\nNanna karagala tatti tatti aaraadhipe\nF#m          B       E\nAaraadhipe ninnannaaraadhipe || 2\n\nE             A\nAaraadhane nan Yesayya\nF#m          B       E\nKondaaduve nan Yesayya\nE             A\nAaraadhane nan Yesayya\nF#m          B       E\nKunidaaduve nan Yesayya\n\n   E             F#m\n1. Kattalpatta katteyaada nanna\nB             E\nBidisi karediruve nee\nC#m              F#m\nNinnannu hottu saaguvante\nB             E\nNannannu upayogisiruve ] 2\n\n   E                F#m\n2. Tappi hoda maganantidde\nB                   E\nEllavannoo kaledukondu bande\nC#m             F#m\nNannellaa tappugala kshamisi\nB                   E\nMatte magana sthaanavanne kotte ] 2",
+    "lyricsText": "ಅಪ್ಪಾ ನಿನ್ ಕರದಲ್ಲಿ ನಾನು\nಜೇಡಿ ಮಣ್ಣಾಗಿರುವಾಗ\nಆ ಜೇಡಿ ಮಣ್ಣಲ್ಲಿ ನೀನು\nಒಳ್ಳೆ ಪಾತ್ರೆಯ ಮಾಡಿರುವೇ ಅಯ್ಯಾ ] 2\n\nನನ್ನ ಕರಗಳ ತಟ್ಟಿ ತಟ್ಟಿ ಆರಾಧಿಪೆ\nಆರಾಧಿಪೆ ನಿನ್ನನ್ನಾರಾಧಿಪೆ || 2\n\nಆರಾಧನೆ ನನ್ ಯೇಸಯ್ಯಾ\nಕೊಂಡಾಡುವೆ ನನ್ ಯೇಸಯ್ಯಾ\nಆರಾಧನೆ ನನ್ ಯೇಸಯ್ಯಾ\nಕುಣಿದಾಡುವೆ ನನ್ ಯೇಸಯ್ಯಾ\n\n1. ಕಟ್ಟಲ್ಪಟ್ಟ ಕತ್ತೆಯಾದ ನನ್ನ\nಬಿಡಿಸಿ ಕರೆದಿರುವೆ ನೀ\nನಿನ್ನನ್ನು ಹೊತ್ತು ಸಾಗುವಂತೆ\nನನ್ನನ್ನು ಉಪಯೋಗಿಸಿರುವೆ ] 2\n\n2. ತಪ್ಪಿ ಹೋದ ಮಗನಂತಿದ್ದೆ\nಎಲ್ಲವನ್ನೂ ಕಳೆದುಕೊಂಡು ಬಂದೆ\nನನ್ನೆಲ್ಲಾ ತಪ್ಪುಗಳ ಕ್ಷಮಿಸಿ\nಮತ್ತೆ ಮಗನ ಸ್ಥಾನವನ್ನೇ ಕೊಟ್ಟೆ ] 2",
+    "updatedAt": "2026-11-30T18:13:08.373Z"
   },
   {
     "id": "song-arunodaya-stotra-bali-253",
@@ -207,20 +193,21 @@
   },
   {
     "id": "song-ati-begane-neeguvudu",
-    "songNumber": "",
+    "songNumber": "259",
     "title": "Ati Begane Neeguvudu",
     "kannadaTitle": "ಅತಿ ಬೇಗನೆ ನೀಗುವುದು",
     "type": "Worship",
     "tempo": 72,
     "styleNumber": "42",
-    "chords": "G",
+    "chords": "C",
     "originalKey": "G",
     "category": "kannada",
     "lyricsImage": null,
     "createdAt": "2026-11-27T13:56:04.439Z",
     "kannadaLyrics": "G                 C\nಅತಿ ಬೇಗನೆ ನೀಗುವುದು\n  D          G\nಈ ಅಲ್ಪ ಉಪದ್ರವವು\nD\nಸೋತು ಹೋಗದಿರು\n    D7           G\nಮನ ಸೋತು ಹೋಗದಿರು\n\n  G               C\n1. ಆಂತರ್ಯ ಮನುಷ್ಯನು ದಿನ ದಿನವು\nD            D7    G\nನೂತನ ಗೊಳ್ಳುವ ವೇಳೆಯಿದು\n\n  G               C\n2. ಸರಿ ಸಾಟಿ ಇಲ್ಲದ ಮಹಿಮೆ\nD            D7    G\nಇದರಿಂದ ನಮಗೆ ದೊರಕುವುದು\n\n  G               C\n3. ಕಾಣುವ ಲೋಕವ ಹುಡುಕಲಿಲ್ಲ\nD            D7    G\nಕಾಣದ ಪರಲೋಕ ಬಯಸುವೆನು\n\n  G              C\n4. ಕ್ರಿಸ್ತನ ನಿಮಿತ್ತದ ನಿಂದೆಗಳು\nD            D7    G\nಭಾಗ್ಯ ನಮಗೆ ಸೌಭಾಗ್ಯವೇ\n\n  G              C\n5. ಕರ್ತನ ಮಹಿಮೆಯ ಬರೋಣದಲ್ಲಿ\nD            D7    G\nಹರ್ಷಿಸಿ ನಾವು ನಲಿಯುವೆವು",
     "englishLyrics": "G                 C\nAti begane neeguvudu\n  D          G\nEe alpa upadravavu\nD\nSotu hogadiru\n    D7           G\nMana sotu hogadiru\n\n  G               C\n1. Aantarya manushyanu dina dinavu\nD            D7    G\nNootana golluva veleyidu\n\n  G               C\n2. Sari saati illada mahime\nD            D7    G\nIdarinda namage dorakuvudu\n\n  G               C\n3. Kaanuva lokava hudukalilla\nD            D7    G\nKaanada paraloka bayasuvenu\n\n  G              C\n4. Kristana nimittada nindegalu\nD            D7    G\nBhaagya namage saubhaagyave\n\n  G              C\n5. Kartana mahimeya baronadalli\nD            D7    G\nHarshisi naavu naliyuvevu",
-    "lyricsText": "G                 C\nಅತಿ ಬೇಗನೆ ನೀಗುವುದು\n  D          G\nಈ ಅಲ್ಪ ಉಪದ್ರವವು"
+    "lyricsText": "G                 C\nಅತಿ ಬೇಗನೆ ನೀಗುವುದು\n  D          G\nಈ ಅಲ್ಪ ಉಪದ್ರವವು\nD\nಸೋತು ಹೋಗದಿರು\n    D7           G\nಮನ ಸೋತು ಹೋಗದಿರು\n\n  G               C\n1. ಆಂತರ್ಯ ಮನುಷ್ಯನು ದಿನ ದಿನವು\nD            D7    G\nನೂತನ ಗೊಳ್ಳುವ ವೇಳೆಯಿದು\n\n  G               C\n2. ಸರಿ ಸಾಟಿ ಇಲ್ಲದ ಮಹಿಮೆ\nD            D7    G\nಇದರಿಂದ ನಮಗೆ ದೊರಕುವುದು\n\n  G               C\n3. ಕಾಣುವ ಲೋಕವ ಹುಡುಕಲಿಲ್ಲ\nD            D7    G\nಕಾಣದ ಪರಲೋಕ ಬಯಸುವೆನು\n\n  G              C\n4. ಕ್ರಿಸ್ತನ ನಿಮಿತ್ತದ ನಿಂದೆಗಳು\nD            D7    G\nಭಾಗ್ಯ ನಮಗೆ ಸೌಭಾಗ್ಯವೇ\n\n  G              C\n5. ಕರ್ತನ ಮಹಿಮೆಯ ಬರೋಣದಲ್ಲಿ\nD            D7    G\nಹರ್ಷಿಸಿ ನಾವು ನಲಿಯುವೆವು",
+    "updatedAt": "2026-11-30T18:03:30.574Z"
   },
   {
     "id": "song-baayaarida-jinke",
@@ -784,6 +771,23 @@
     "category": "kannada",
     "originalKey": "D",
     "kannadaTitle": "ಪರಲೋಕದಲ್ಲಿ ಇರುವ ತಂದೆ"
+  },
+  {
+    "id": "song-saadhyavu-ella-saadhyavu",
+    "songNumber": "",
+    "title": "Saadhyavu Ella Saadhyavu",
+    "kannadaTitle": "ಸಾಧ್ಯವು ಎಲ್ಲಾ ಸಾಧ್ಯವು",
+    "type": "Praise",
+    "tempo": 96,
+    "styleNumber": "54",
+    "chords": "D",
+    "originalKey": "D",
+    "category": "kannada",
+    "lyricsImage": null,
+    "kannadaLyrics": "D               F#m\nಸಾಧ್ಯವು ಎಲ್ಲಾ ಸಾಧ್ಯವು\nG        D    Em\nನಿನ್ನಿಂದ ಎಲ್ಲಾ ಸಾಧ್ಯ\nA\nಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\n       G             D\nನಿನ್ನಿಂದ್ ಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\n\n   D           G\n1. ಸಮುದ್ರ ನಿನ್ನ ಕಂಡು\nA          D\nಹೆದರಿ ಓಡಿತಯ್ಯಾ\nBm             Em\nಯೋರ್ದಾನ್ ನಿನ್ನ ಕಂಡು\nA       A7       D\nಹಿಂಜಾರಿ ಹೋಯಿತಯ್ಯಾ\n\n   D              G\n2. ಕಡಲ ಮೇಲೆ ನಡೆದೆ ಎಲ್ಲಾ\nA             D\nಬಿರುಗಾಳಿ ಅಡಗಿಸಿದೆ\nBm         Em\nಸೈತನನ ಜಜ್ಜಿರುವೇ\nA     A7   D\nಸರ್ವ ಶಕ್ತ ನೀನೆ\n\n   D           G\n3. ಸತ್ತು ಎದ್ದೆಯಲ್ಲಾ\nA          D\nಮರಣವ ಗೆದ್ದೆಯಲ್ಲಾ\nBm            Em\nಮತ್ತೆ ನೀ ಬರುವೆಯಲ್ಲಾ\nA       A7       D\nರೂಪಾಂತರ ತರುವೆಯಲ್ಲಾ\n\n   D              G\n4. ನಿನ್ ನಾಮ್ ಎತ್ತಿದರೆ\nA          D\nಸೈತಾನ ಓಡುವನು\n       Bm            Em\nನಿನ್ ನಾಮದಿ ಕೈ ಚಾಚಲು\nA       A7     D\nರೋಗವು ನೀಗುವದು",
+    "englishLyrics": "D               F#m\nSaadhyavu ella saadhyavu\nG        D    Em\nNinninda ella saadhya\nA\nAsaadhyavu ondoo illa\n       G             D\nNinnind asaadhyavu ondoo illa\n\n   D           G\n1. Samudra ninna kandu\nA          D\nHedari oditayyaa\nBm             Em\nYordaan ninna kandu\nA       A7       D\nHinjaari hoyitayyaa\n\n   D              G\n2. Kadala mele nadede ellaa\nA             D\nBirugaali adagiside\nBm         Em\nSaitanana jajjiruve\nA     A7   D\nSarva shakta neene\n\n   D           G\n3. Sattu eddeyallaa\nA          D\nMaranava geddeyallaa\nBm            Em\nMatte nee baruveyallaa\nA       A7       D\nRoopaantara taruveyallaa\n\n   D              G\n4. Nin naam ettidare\nA          D\nSaitaana oduvanu\n       Bm            Em\nNin naamadi kai chaachalu\nA       A7     D\nRogavu neeguvadu",
+    "lyricsText": "ಸಾಧ್ಯವು ಎಲ್ಲಾ ಸಾಧ್ಯವು\nನಿನ್ನಿಂದ ಎಲ್ಲಾ ಸಾಧ್ಯ\nಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\nನಿನ್ನಿಂದ್ ಅಸಾಧ್ಯವು ಒಂದೂ ಇಲ್ಲ\n\n1. ಸಮುದ್ರ ನಿನ್ನ ಕಂಡು\nಹೆದರಿ ಓಡಿತಯ್ಯಾ\nಯೋರ್ದಾನ್ ನಿನ್ನ ಕಂಡು\nಹಿಂಜಾರಿ ಹೋಯಿತಯ್ಯಾ\n\n2. ಕಡಲ ಮೇಲೆ ನಡೆದೆ ಎಲ್ಲಾ\nಬಿರುಗಾಳಿ ಅಡಗಿಸಿದೆ\nಸೈತನನ ಜಜ್ಜಿರುವೇ\nಸರ್ವ ಶಕ್ತ ನೀನೆ\n\n3. ಸತ್ತು ಎದ್ದೆಯಲ್ಲಾ\nಮರಣವ ಗೆದ್ದೆಯಲ್ಲಾ\nಮತ್ತೆ ನೀ ಬರುವೆಯಲ್ಲಾ\nರೂಪಾಂತರ ತರುವೆಯಲ್ಲಾ\n\n4. ನಿನ್ ನಾಮ್ ಎತ್ತಿದರೆ\nಸೈತಾನ ಓಡುವನು\nನಿನ್ ನಾಮದಿ ಕೈ ಚಾಚಲು\nರೋಗವು ನೀಗುವದು",
+    "createdAt": "2026-11-30T17:57:22.538Z"
   },
   {
     "id": "song-santosha-dinda-ullasadinda",
