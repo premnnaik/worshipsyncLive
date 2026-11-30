@@ -1,6 +1,7 @@
 {
   "name": "worshipsync-app",
   "version": "1.0.0",
+  "type": "module",
   "description": "Live Worship Sync App for Church Worship Teams",
   "scripts": {
     "dev": "node start-dev.js",
