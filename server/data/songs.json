@@ -1,23 +1,5 @@
 [
   {
-    "id": "song-aananda-paramananda",
-    "songNumber": "303",
-    "title": "Aananda Paramaananda Kristanalliruvude",
-    "kannadaTitle": "ಆನಂದ ಪರಮಾನಂದ ಕ್ರಿಸ್ತನಲ್ಲಿರುವುದೆ ಆನಂದ",
-    "type": "Praise",
-    "tempo": 99,
-    "styleNumber": "82",
-    "chords": "G",
-    "originalKey": "G",
-    "category": "kannada",
-    "lyricsImage": null,
-    "createdAt": "2026-11-19T17:28:59.049Z",
-    "kannadaLyrics": "G                      C             G\nಆನಂದ ಪರಮಾನಂದ ಕ್ರಿಸ್ತನಲ್ಲಿರುವುದೆ ಆನಂದ ||2\nG\nನಿನ್ನ ನಾಮ ಸುಗಂಧದ ಪರಿಮಳ ತೈಲ\nD                      G\nಲೋಕದಲ್ ಎಲ್ಲೆಲ್ಲೂ ಸುವಾಸನೆ ಬೀರುವುದು ||2\nG        C        D        G\nಹಲ್ಲೇಲೂಯಾ ಹಲ್ಲೇಲೂಯಾ ಹಲ್ಲೇಲೂಯಾ -2\n\nC                      G\n1. ಯೇಸುವಿನ ಮುಖದ ದರ್ಶನ ಕಂಡೇ\nD                      G\nಸಾವಿನ ಜನರಲ್ಲಿ ಶ್ರೇಷ್ಠನೆಂದು ಹೇಳುವೇ ||2\nC                      G\nಆಲೋಚನೆಯಲ್ಲಿ ಕರ್ತನು ಆತನೇ\nD                      G\nಸ್ತುತಿ ಸ್ತೋತ್ರವೇ ಹೇಳಿ ಎಂದೆಂದೂ ನಾ ಹಾಡುವೇ ||2\n\nC                      G\n2. ಕರ್ತನ ಮುಖದ ಪ್ರಕಾಶ ಕಂಡೇ\nD                      G\nಶಾಂತಿ ಕೊಡಲು ನನ್ನ ಹೃದಯದಿ ಬಂದನು ||2\nC                      G\nದೇವದರ್ಶನ ಗೀತೆಗಳು ನಿನಗೇ\nD                      G\nಘನ ಮಹಿಮೆ ಹೇಳಿ ಹರ್ಷಿಸಿ ನಾ ಹಾಡುವೇ ||2",
-    "englishLyrics": "G                      C             G\nAnanda paramananda kristanalliruvude ananda ||2\nG\nNinna nama sugandhada parimala taila\nD                      G\nLokadal ellellu suvasane biruvudu ||2\nG        C        D        G\nHalleluya Halleluya Halleluya -2\n\nC                      G\n1. Yesuvina mukhada darshana kande\nD                      G\nSavina janaralli shreshtanendu heluve ||2\nC                      G\nAlochaneyalli kartanu atane\nD                      G\nStuti stotrave heli endendu na haaduve ||2\n\nC                      G\n2. Kartana mukhada prakasha kande\nD                      G\nShanti kodalu nanna hrudayadi bandanu ||2\nC                      G\nDevadarshana gitegalu ninage\nD                      G\nGhana mahime heli harshisi na haaduve ||2",
-    "lyricsText": "G                      C             G\nಆನಂದ ಪರಮಾನಂದ ಕ್ರಿಸ್ತನಲ್ಲಿರುವುದೆ ಆನಂದ\nG\nನಿನ್ನ ನಾಮ ಸುಗಂಧದ ಪರಿಮಳ ತೈಲ",
-    "updatedAt": "2026-11-30T15:21:12.957Z"
-  },
-  {
     "id": "song-aaraadhane-immaanuvela",
     "songNumber": "",
     "title": "Aaraadhane Immaanuvela",
@@ -105,20 +87,21 @@
   },
   {
     "id": "song-abrahamaana-devare-ninage",
-    "songNumber": "",
+    "songNumber": "2122",
     "title": "Abrahamaana Devare Ninage Aaraadhane",
     "kannadaTitle": "ಅಬ್ರಹಾಮನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ",
     "type": "Worship",
-    "tempo": 72,
-    "styleNumber": "46",
-    "chords": "Fm",
+    "tempo": 70,
+    "styleNumber": "35",
+    "chords": "Em",
     "originalKey": "Fm",
     "category": "kannada",
     "lyricsImage": null,
     "createdAt": "2026-11-27T13:56:04.439Z",
     "kannadaLyrics": "Fm                        D# C# B7  Fm\nಅಬ್ರಹಾಮನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ\nFm                        D# C# B7  Fm\nಇಸಾಕನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ\nFm          A#m D#       Fm\nಯಾಕೋಬಿನ ದೇವರೆ ನಿನಗೆ -2\nC# D#   Fm\nಆರಾಧನೆ -2\nG#              D#\nತಂದೆ ಮಗನಿಗೆ ಪವಿತ್ರಾತ್ಮರಿಗೆ\nC#        C    Fm\nನಾ ಮಾಡುವೆ ಆರಾಧನೆ\nC# D#   Fm\nಆರಾಧನೆ -2\n\n  Fm                       D#\n1. ನಾನು ಸುಖವಾಗಿ ಬಾಳಬೇಕೆಂದು\nC#     D#        Fm\nನನ್ನನ್ನು ಸೃಷ್ಟಿ ಮಾಡಿದೆ\nFm                     D#\nನಾನು ನಿನ್ನ ಸ್ತುತಿಸಬೇಕೆಂದು\nC#       D#    Fm\nಹೆಸರಿಡಿದು ನೀ ಕರೆದೆ ||2\nFm           A#m          Fm\nಕೃಪಾಪೂರ್ಣನೇ ಓ ಕೃಪಾಪೂರ್ಣನೇ -2\nG#       D#\nಉಸಿರಿರುವ ದಿನವೆಲ್ಲಾ\nC#     D#    Fm\nನಾ ಮಾಡುವೆ ಆರಾಧನೆ ||2\n\n  Fm                       D#\n2. ಹೃದಯದ ತುಂಬಾ ನಿನ್ನ ಜ್ಞಾಪಕಾ\nC#     D#         Fm\nಅದನ್ನು ಬಿಟ್ಟರೆ ಬೇರೇನಿಲ್ಲಪ್ಪ\nFm                   D#\nಲೋಕವೆಲ್ಲ ಹುಡುಕಿ ನಾ ಬಂದೆ\nC#       D#         Fm\nಎಲ್ಲೂ ಸಿಗಲಿಲ್ಲ ನಿನ್ನಂಥ ತಂದೆ ||||2\nFm           A#m          Fm\nಕರುಣಾಮಯನೇ ಓ ಕರುಣಾಮಯನೇ -2\nG#       D#\nಬದುಕಿರುವ ದಿನವೆಲ್ಲಾ\nC#     D#    Fm\nನಾ ಮಾಡುವೆ ಆರಾಧನೆ ||2",
     "englishLyrics": "Fm                        D# C# B7  Fm\nAbrahamaana devare ninage aaraadhane\nFm                        D# C# B7  Fm\nIsaakana devare ninage aaraadhane\nFm          A#m D#       Fm\nYaakobina devare ninage -2\nC# D#   Fm\nAaraadhane -2\nG#              D#\nTande maganige pavitraatmarige\nC#        C    Fm\nNaa maaduve aaraadhane\nC# D#   Fm\nAaraadhane -2\n\n  Fm                       D#\n1. Naanu sukhavaagi baalabekendu\nC#     D#        Fm\nNannannu srushti maadide\nFm                     D#\nNaanu ninna stutisabekendu\nC#       D#    Fm\nHesarididu nee karede ||2\nFm           A#m          Fm\nKrupaapoornane o krupaapoornane -2\nG#       D#\nUsiriruva dinavellaa\nC#     D#    Fm\nNaa maaduve aaraadhane ||2\n\n  Fm                       D#\n2. Hrudayada tumbaa ninna jnaapakaa\nC#     D#         Fm\nAdannu bittare berenillappa\nFm                   D#\nLokavella huduki naa bande\nC#       D#         Fm\nElloo sigalilla ninnantha tande ||||2\nFm           A#m          Fm\nKarunaamayane o karunaamayane -2\nG#       D#\nBadukiruva dinavellaa\nC#     D#    Fm\nNaa maaduve aaraadhane ||2",
-    "lyricsText": "Fm                        D# C# B7  Fm\nಅಬ್ರಹಾಮನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ\nFm                        D# C# B7  Fm\nಇಸಾಕನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ"
+    "lyricsText": "Fm                        D# C# B7  Fm\nಅಬ್ರಹಾಮನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ\nFm                        D# C# B7  Fm\nಇಸಾಕನ ದೇವರೆ ನಿನಗೆ ಆರಾಧನೆ\nFm          A#m D#       Fm\nಯಾಕೋಬಿನ ದೇವರೆ ನಿನಗೆ -2\nC# D#   Fm\nಆರಾಧನೆ -2\nG#              D#\nತಂದೆ ಮಗನಿಗೆ ಪವಿತ್ರಾತ್ಮರಿಗೆ\nC#        C    Fm\nನಾ ಮಾಡುವೆ ಆರಾಧನೆ\nC# D#   Fm\nಆರಾಧನೆ -2\n\n  Fm                       D#\n1. ನಾನು ಸುಖವಾಗಿ ಬಾಳಬೇಕೆಂದು\nC#     D#        Fm\nನನ್ನನ್ನು ಸೃಷ್ಟಿ ಮಾಡಿದೆ\nFm                     D#\nನಾನು ನಿನ್ನ ಸ್ತುತಿಸಬೇಕೆಂದು\nC#       D#    Fm\nಹೆಸರಿಡಿದು ನೀ ಕರೆದೆ ||2\nFm           A#m          Fm\nಕೃಪಾಪೂರ್ಣನೇ ಓ ಕೃಪಾಪೂರ್ಣನೇ -2\nG#       D#\nಉಸಿರಿರುವ ದಿನವೆಲ್ಲಾ\nC#     D#    Fm\nನಾ ಮಾಡುವೆ ಆರಾಧನೆ ||2\n\n  Fm                       D#\n2. ಹೃದಯದ ತುಂಬಾ ನಿನ್ನ ಜ್ಞಾಪಕಾ\nC#     D#         Fm\nಅದನ್ನು ಬಿಟ್ಟರೆ ಬೇರೇನಿಲ್ಲಪ್ಪ\nFm                   D#\nಲೋಕವೆಲ್ಲ ಹುಡುಕಿ ನಾ ಬಂದೆ\nC#       D#         Fm\nಎಲ್ಲೂ ಸಿಗಲಿಲ್ಲ ನಿನ್ನಂಥ ತಂದೆ ||||2\nFm           A#m          Fm\nಕರುಣಾಮಯನೇ ಓ ಕರುಣಾಮಯನೇ -2\nG#       D#\nಬದುಕಿರುವ ದಿನವೆಲ್ಲಾ\nC#     D#    Fm\nನಾ ಮಾಡುವೆ ಆರಾಧನೆ ||2",
+    "updatedAt": "2026-11-30T18:16:33.877Z"
   },
   {
     "id": "song-appa-appa-yesappa-neene",
@@ -187,9 +170,10 @@
     "category": "kannada",
     "lyricsImage": null,
     "createdAt": "2026-11-19T17:58:32.766Z",
-    "kannadaLyrics": "Cm\nಅರುಣೋದಯ ಸ್ತೋತ್ರ ಬಲಿ\nFm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ ||2\nG\nಆರಾಧನೆ ಸ್ತೋತ್ರ ಬಲಿ\nCm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ ||2\nFm          Cm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ -2\n\nCm\n1. ಎಬಿನೇಜರ್ ಎಬಿನೇಜರ್ ಇದುವರೆಗೂ ಕಾಪಾಡಿರುವೆ\nFm                     G          Cm\nಇದುವರೆಗೂ ಕಾಪಾಡಿರುವೆ ಎಬಿನೇಜರ್ ಎಬಿನೇಜರ್ ||2\nAb                     G\nಪರಿಶುದ್ಧ ದೇವನೇ ಪರಲೋಕ ರಾಜನೇ\nAb                     G          Cm\nಪರಲೋಕ ರಾಜನೇ ಪರಿಶುದ್ಧ ದೇವನೇ ||2\n\nCm\n2. ಎಲ್-ಷಡಾಯ್ ಎಲ್-ಷಡಾಯ್ ಸರ್ವಶಕ್ತ ನೀನೇ\nFm                     G          Cm\nಸರ್ವಶಕ್ತ ನೀನೇ ಎಲ್-ಷಡಾಯ್ ಎಲ್-ಷಡಾಯ್ ||2\nG\nಎಲ್-ರೋಯಿ ಎಲ್-ರೋಯಿ ನನ್ನನ್ನು ಕಾಣ್ವವನೇ\nCm\nನನ್ನನ್ನು ಕಾಣ್ವವನೇ ಎಲ್-ರೋಯಿ ಎಲ್-ರೋಯಿ ||2\n\nCm\n3. ಯೆಹೋವ ಯೀರೇ ಎಲ್ಲವ ಒದಗಿಸುವೆ\nFm                     G          Cm\nಎಲ್ಲವ ಒದಗಿಸುವೆ ಯೆಹೋವ ಯೀರೇ ||2\nG\nಅತಿಶಯ ದೇವನೆ ಆಲೋಚನಾ ಕರ್ತನೇ\nCm\nಆಲೋಚನಾ ಕರ್ತನೇ ಅತಿಶಯ ದೇವನೆ ||2",
-    "englishLyrics": "Cm\nArunodaya stotra bali\nFm\nAppa appa nimage tane ||2\nG\nAradhane stotra bali\nCm\nAppa appa nimage tane ||2\nFm          Cm\nAppa appa nimage tane -2\n\nCm\n1. Ebenezer Ebenezer iduvaregu kapadiruve\nFm                     G          Cm\nIduvaregu kapadiruve Ebenezer Ebenezer ||2\nAb                     G\nParishuddha devane paraloka rajane\nAb                     G          Cm\nParaloka rajane parishuddha devane ||2\n\nCm\n2. El-Shaddai El-Shaddai sarvashakta neene\nFm                     G          Cm\nSarvashakta neene El-Shaddai El-Shaddai ||2\nG\nEl-Roi El-Roi nannannu kanvavane\nCm\nNannannu kanvavane El-Roi El-Roi ||2\n\nCm\n3. Jehovah Jireh ellava odaguṣuve\nFm                     G          Cm\nEllava odaguṣuve Jehovah Jireh ||2\nG\nAtishaya devane alochana kartane\nCm\nAlochana kartane atishaya devane ||2",
-    "lyricsText": "Cm\nಅರುಣೋದಯ ಸ್ತೋತ್ರ ಬಲಿ\nFm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ"
+    "kannadaLyrics": "Cm              G#    A#\nಅರುಣೋದಯದ ಸ್ತೋತ್ರ ಬಲಿ\nG        G#      Cm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\nCm       G#     A#\nಆರಾಧನಾ ಸ್ತೋತ್ರ ಬಲಿ\nG        G#      Cm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\n\nG        G#      Cm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\nG        G#      Cm\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\n\n   Cm               A#\n1. ಯೆಹೋವಾ ಯೀರೆ\nG#            Cm\nಎಲ್ಲವ ಒದಗಿಸುವೇ\nCm     D#     Fm\nಎಲ್ಲವ ಒದಗಿಸುವೇ\nG#         Cm\nಯೆಹೋವಾ ಯೀರೆ\n\n   Cm              A#\n2. ಯೆಹೋವಾ ಶಾಲೋಮ್\nG#             Cm\nಸಮಾಧಾನ ಕರ್ತನು ನೀ\nCm         D#     Fm\nಸಮಾಧಾನ ಕರ್ತನು ನೀ\nG#             Cm\nಯೆಹೋವಾ ಶಾಲೋಮ್\n\n   Cm              A#\n3. ಯೆಹೋವಾ ನಿಸ್ಸಿಯೇ\nG#              Cm\nಎಂದೆಂದೂ ಜಯ ಕೊಡುವೇ\nCm       D#     Fm\nಎಂದೆಂದೂ ಜಯಕೊಡುವೆ ನೀ\nG#              Cm\nಯೆಹೋವಾ ನಿಸ್ಸಿಯೇ\n\n   Cm               A#\n4. ಎಲ್ ರೋಹೀ ಎಲ್ ರೋಹೀ\nG#             Cm\nನನ್ನನ್ನು ಕಂಡವನೇ\nCm       D#    Fm\nನನ್ನನ್ನು ಕಂಡವನೇ\nG#             Cm\nಎಲ್ ರೋಹೀ ಎಲ್ ರೋಹೀ\n\n   Cm                  A#\n5. ಎಲ್ ಶದ್ದಾಯ್ ಎಲ್ ಶದ್ದಾಯ್\nG#            Cm\nಸರ್ವಶಕ್ತ ನೀವೇ\nCm     D#     Fm\nಸರ್ವ ಶಕ್ತ ನೀವೇ\nG#                 Cm\nಎಲ್ ಶದ್ದಾಯ್ ಎಲ್ ಶದ್ದಾಯ್\n\n   Cm              A#\n6. ಎಬಿನೇಜರ್ ಎಬಿನೇಜರ್\nG#              Cm\nಇದುವರೆಗೂ ಉಪಕರಿಸಿದೆ\nCm         D#    Fm\nಇದುವರೆಗೂ ಉಪಕರಿಸಿದೆ\nG#              Cm\nಎಬಿನೇಜರ್ ಎಬಿನೇಜರ್\n\n   Cm             A#\n7. ಅತಿಶಯ ದೇವನೇ\nG#             Cm\nಅಲೋಚನಾ ಕರ್ತ ನೀ\nCm       D#     Fm\nಅಲೋಚನಾ ಕರ್ತನೇ\nG#             Cm\nಅತಿಶಯ ದೇವನೇ\n\n   Cm             A#\n8. ಯೆಹೋವಾ ಶಮ್ಮಾ\nG#             Cm\nಜೊತೆಯಲ್ಲೇ ಇರುವವನೇ\nCm       D#    Fm\nಜೊತೆಯಲ್ಲೇ ಇರುವವನೇ\nG#             Cm\nಯೆಹೋವಾ ಶಮ್ಮಾ\n\n   Cm              A#\n9. ಯೆಹೋವಾ ರಾಫಾ\nG#             Cm\nಆರೋಗ್ಯದಾಯಕನೇ\nCm       D#    Fm\nಆರೋಗ್ಯದಾಯಕನೇ\nG#             Cm\nಯೆಹೋವಾ ರಾಫಾ\n\n   Cm              A#\n10. ಪರಿಶುದ್ಧ ದೇವನೇ\nG#           Cm\nಪರಲೋಕ ರಾಜನೇ\nCm       D#  Fm\nಪರಲೋಕ ರಾಜನೇ\nG#           Cm\nಪರಿಶುದ್ಧ ದೇವನೇ",
+    "englishLyrics": "Cm              G#    A#\nArunodayada stotra bali\nG        G#      Cm\nAppa appa nimage taane\nCm       G#     A#\nAaraadhanaa stotra bali\nG        G#      Cm\nAppa appa nimage taane\n\nG        G#      Cm\nAppa appa nimage taane\nG        G#      Cm\nAppa appa nimage taane\n\n   Cm               A#\n1. Yehovaa Yeere\nG#            Cm\nEllava odagisuve\nCm     D#     Fm\nEllava odagisuve\nG#         Cm\nYehovaa Yeere\n\n   Cm              A#\n2. Yehovaa Shaalom\nG#             Cm\nSamaadhaana kartanu nee\nCm         D#     Fm\nSamaadhaana kartanu nee\nG#             Cm\nYehovaa Shaalom\n\n   Cm              A#\n3. Yehovaa Nissiye\nG#              Cm\nEndendoo jaya koduve\nCm       D#     Fm\nEndendoo jaya koduve nee\nG#              Cm\nYehovaa Nissiye\n\n   Cm               A#\n4. El Rohee El Rohee\nG#             Cm\nNannannu kandavane\nCm       D#    Fm\nNannannu kandavane\nG#             Cm\nEl Rohee El Rohee\n\n   Cm                  A#\n5. El Shaddaay El Shaddaay\nG#            Cm\nSarvashakta neeve\nCm     D#     Fm\nSarva shakta neeve\nG#                 Cm\nEl Shaddaay El Shaddaay\n\n   Cm              A#\n6. Ebinejar Ebinejar\nG#              Cm\nIduvaregoo upakariside\nCm         D#    Fm\nIduvaregoo upakariside\nG#              Cm\nEbinejar Ebinejar\n\n   Cm             A#\n7. Atishaya Devane\nG#             Cm\nAlochanakarata nee\nCm       D#     Fm\nAlochanakaratane\nG#             Cm\nAtishaya Devane\n\n   Cm             A#\n8. Yehovaa Shammaa\nG#             Cm\nJoteyalle iruvavane\nCm       D#    Fm\nJoteyalle iruvavane\nG#             Cm\nYehovaa Shammaa\n\n   Cm              A#\n9. Yehovaa Raafaa\nG#             Cm\nAarogyadaayakane\nCm       D#    Fm\nAarogyadaayakane\nG#             Cm\nYehovaa Raafaa\n\n   Cm              A#\n10. Parishuddha Devane\nG#           Cm\nParaloka Raajane\nCm       D#  Fm\nParaloka Raajane\nG#           Cm\nParishuddha Devane",
+    "lyricsText": "ಅರುಣೋದಯದ ಸ್ತೋತ್ರ ಬಲಿ\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\nಆರಾಧನಾ ಸ್ತೋತ್ರ ಬಲಿ\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\n\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\nಅಪ್ಪಾ ಅಪ್ಪಾ ನಿಮಗೆ ತಾನೇ\n\n1. ಯೆಹೋವಾ ಯೀರೆ\nಎಲ್ಲವ ಒದಗಿಸುವೇ\nಎಲ್ಲವ ಒದಗಿಸುವೇ\nಯೆಹೋವಾ ಯೀರೆ\n\n2. ಯೆಹೋವಾ ಶಾಲೋಮ್\nಸಮಾಧಾನ ಕರ್ತನು ನೀ\nಸಮಾಧಾನ ಕರ್ತನು ನೀ\nಯೆಹೋವಾ ಶಾಲೋಮ್\n\n3. ಯೆಹೋವಾ ನಿಸ್ಸಿಯೇ\nಎಂದೆಂದೂ ಜಯ ಕೊಡುವೇ\nಎಂದೆಂದೂ ಜಯಕೊಡುವೆ ನೀ\nಯೆಹೋವಾ ನಿಸ್ಸಿಯೇ\n\n4. ಎಲ್ ರೋಹೀ ಎಲ್ ರೋಹೀ\nನನ್ನನ್ನು ಕಂಡವನೇ\nನನ್ನನ್ನು ಕಂಡವನೇ\nಎಲ್ ರೋಹೀ ಎಲ್ ರೋಹೀ\n\n5. ಎಲ್ ಶದ್ದಾಯ್ ಎಲ್ ಶದ್ದಾಯ್\nಸರ್ವಶಕ್ತ ನೀವೇ\nಸರ್ವ ಶಕ್ತ ನೀವೇ\nಎಲ್ ಶದ್ದಾಯ್ ಎಲ್ ಶದ್ದಾಯ್\n\n6. ಎಬಿನೇಜರ್ ಎಬಿನೇಜರ್\nಇದುವರೆಗೂ ಉಪಕರಿಸಿದೆ\nಇದುವರೆಗೂ ಉಪಕರಿಸಿದೆ\nಎಬಿನೇಜರ್ ಎಬಿನೇಜರ್\n\n7. ಅತಿಶಯ ದೇವನೇ\nಅಲೋಚನಾ ಕರ್ತ ನೀ\nಅಲೋಚನಾ ಕರ್ತನೇ\nಅತಿಶಯ ದೇವನೇ\n\n8. ಯೆಹೋವಾ ಶಮ್ಮಾ\nಜೊತೆಯಲ್ಲೇ ಇರುವವನೇ\nಜೊತೆಯಲ್ಲೇ ಇರುವವನೇ\nಯೆಹೋವಾ ಶಮ್ಮಾ\n\n9. ಯೆಹೋವಾ ರಾಫಾ\nಆರೋಗ್ಯದಾಯಕನೇ\nಆರೋಗ್ಯದಾಯಕನೇ\nಯೆಹೋವಾ ರಾಫಾ\n\n10. ಪರಿಶುದ್ಧ ದೇವನೇ\nಪರಲೋಕ ರಾಜನೇ\nಪರಲೋಕ ರಾಜನೇ\nಪರಿಶುದ್ಧ ದೇವನೇ",
+    "updatedAt": "2026-11-30T18:19:25.971Z"
   },
   {
     "id": "song-ati-begane-neeguvudu",
