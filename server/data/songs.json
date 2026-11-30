@@ -1,20 +1,21 @@
 [
   {
     "id": "song-aaraadhane-immaanuvela",
-    "songNumber": "",
+    "songNumber": "1523",
     "title": "Aaraadhane Immaanuvela",
     "kannadaTitle": "ಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ",
     "type": "Worship",
-    "tempo": 72,
-    "styleNumber": "46",
+    "tempo": 69,
+    "styleNumber": "35",
     "chords": "Em",
     "originalKey": "Em",
     "category": "kannada",
     "lyricsImage": null,
     "createdAt": "2026-11-27T13:56:04.439Z",
-    "kannadaLyrics": "  Em                  D\n1. ಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\nC       D       Em\nಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\n    C                D\nನಮ್ಮ ಜೊತೆಯಲ್ಲಿ ಇರುವವನೆ\nAm           Bm       Em\nನಮ್ಮ ಮಧ್ಯದಲ್ಲಿ ವಾಸಿಸುವವನೆ ||2\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm  Em\nಇಮ್ಮಾನುವೇಲನೇ ||2\n\n  Em                    D\n2. ಎಲ್-ಒಲಾಮ್ ದೇವನೆ ಆರಾಧನೆ\nC         D    Em\nನಿರಂತರ ದೇವನೆ ಆರಾಧನೆ\nEm          D\nನಿತ್ಯದೇವನು ನೀನೇ\n    Am      Bm     Em\nಮಹಾ ಪರಿಶುದ್ಧರಾಜಾ ನೀನೇ\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm   Em\nಎಲ್-ಒಲಾಮ್ ದೇವನೇ ||2\n\n  Em                    D\n3. ಎಲ್-ಶಡಾಯ್ ದೇವನೆ ಆರಾಧನೆ\nC         D    Em\nಸರ್ವಶಕ್ತನೆ ಆರಾಧನೆ\nEm            D\nನೀ ಸರ್ವಸೃಷ್ಟಿ ಕರ್ತನೇ\n    Am        Bm     Em\nಸರ್ವ ಲೋಕವನ್ನು ಆಳುವವನೆ\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm   Em\nಎಲ್ ಶಡಾಯ್ ದೇವನೇ ||2",
-    "englishLyrics": "  Em                  D\n1. Aaraadhane Immaanuvela\nC       D       Em\nAaraadhane Immaanuvela\n    C                D\nNamma joteyalli iruvavane\nAm           Bm       Em\nNamma madhyadalli vaasisuvavane ||2\n\n  Em        D\nNee parishuddha nee parishuddha\nC       Bm  Em\nImmaanuvelane ||2\n\n  Em                    D\n2. El-Olam devane aaraadhane\nC         D    Em\nNirantara devane aaraadhane\nEm          D\nNityadevanu neene\n    Am      Bm     Em\nMahaa parishuddharaajaa neene\n\n  Em        D\nNee parishuddha nee parishuddha\nC       Bm   Em\nEl-Olam devane ||2\n\n  Em                    D\n3. El-Shaddai devane aaraadhane\nC         D    Em\nSarvashaktane aaraadhane\nEm            D\nNee sarvasrushti kartane\n    Am        Bm     Em\nSarva lokavannu aaluvavane\n\n  Em        D\nNee parishuddha nee parishuddha\nC       Bm   Em\nEl-Shaddai devane ||2",
-    "lyricsText": "  Em                  D\n1. ಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\nC       D       Em\nಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ"
+    "kannadaLyrics": "Em                  D\n1. ಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\nC       D       Em\nಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\n    C                D\nನಮ್ಮ ಜೊತೆಯಲ್ಲಿ ಇರುವವನೆ\nAm           Bm       Em\nನಮ್ಮ ಮಧ್ಯದಲ್ಲಿ ವಾಸಿಸುವವನೆ ||2\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm  Em\nಇಮ್ಮಾನುವೇಲನೇ ||2\n\n  Em                    D\n2. ಎಲ್-ಒಲಾಮ್ ದೇವನೆ ಆರಾಧನೆ\nC         D    Em\nನಿರಂತರ ದೇವನೆ ಆರಾಧನೆ\nEm          D\nನಿತ್ಯದೇವನು ನೀನೇ\n    Am      Bm     Em\nಮಹಾ ಪರಿಶುದ್ಧರಾಜಾ ನೀನೇ\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm   Em\nಎಲ್-ಒಲಾಮ್ ದೇವನೇ ||2\n\n  Em                    D\n3. ಎಲ್-ಶಡಾಯ್ ದೇವನೆ ಆರಾಧನೆ\nC         D    Em\nಸರ್ವಶಕ್ತನೆ ಆರಾಧನೆ\nEm            D\nನೀ ಸರ್ವಸೃಷ್ಟಿ ಕರ್ತನೇ\n    Am        Bm     Em\nಸರ್ವ ಲೋಕವನ್ನು ಆಳುವವನೆ\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm   Em\nಎಲ್ ಶಡಾಯ್ ದೇವನೇ ||2",
+    "englishLyrics": "Em                  D\n1. Aaraadhane Immaanuvela\nC       D       Em\nAaraadhane Immaanuvela\n    C                D\nNamma joteyalli iruvavane\nAm           Bm       Em\nNamma madhyadalli vaasisuvavane ||2\n\n  Em        D\nNee parishuddha nee parishuddha\nC       Bm  Em\nImmaanuvelane ||2\n\n  Em                    D\n2. El-Olam devane aaraadhane\nC         D    Em\nNirantara devane aaraadhane\nEm          D\nNityadevanu neene\n    Am      Bm     Em\nMahaa parishuddharaajaa neene\n\n  Em        D\nNee parishuddha nee parishuddha\nC       Bm   Em\nEl-Olam devane ||2\n\n  Em                    D\n3. El-Shaddai devane aaraadhane\nC         D    Em\nSarvashaktane aaraadhane\nEm            D\nNee sarvasrushti kartane\n    Am        Bm     Em\nSarva lokavannu aaluvavane\n\n  Em        D\nNee parishuddha nee parishuddha\nC       Bm   Em\nEl-Shaddai devane ||2",
+    "lyricsText": "Em                  D\n1. ಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\nC       D       Em\nಆರಾಧನೆ ಇಮ್ಮಾನುವೇಲ\n    C                D\nನಮ್ಮ ಜೊತೆಯಲ್ಲಿ ಇರುವವನೆ\nAm           Bm       Em\nನಮ್ಮ ಮಧ್ಯದಲ್ಲಿ ವಾಸಿಸುವವನೆ ||2\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm  Em\nಇಮ್ಮಾನುವೇಲನೇ ||2\n\n  Em                    D\n2. ಎಲ್-ಒಲಾಮ್ ದೇವನೆ ಆರಾಧನೆ\nC         D    Em\nನಿರಂತರ ದೇವನೆ ಆರಾಧನೆ\nEm          D\nನಿತ್ಯದೇವನು ನೀನೇ\n    Am      Bm     Em\nಮಹಾ ಪರಿಶುದ್ಧರಾಜಾ ನೀನೇ\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm   Em\nಎಲ್-ಒಲಾಮ್ ದೇವನೇ ||2\n\n  Em                    D\n3. ಎಲ್-ಶಡಾಯ್ ದೇವನೆ ಆರಾಧನೆ\nC         D    Em\nಸರ್ವಶಕ್ತನೆ ಆರಾಧನೆ\nEm            D\nನೀ ಸರ್ವಸೃಷ್ಟಿ ಕರ್ತನೇ\n    Am        Bm     Em\nಸರ್ವ ಲೋಕವನ್ನು ಆಳುವವನೆ\n\n  Em        D\nನೀ ಪರಿಶುದ್ಧ ನೀ ಪರಿಶುದ್ಧ\nC       Bm   Em\nಎಲ್ ಶಡಾಯ್ ದೇವನೇ ||2",
+    "updatedAt": "2026-11-30T18:21:32.120Z"
   },
   {
     "id": "song-aaraadhane-stuti-aaraadhane",
@@ -35,12 +36,12 @@
   },
   {
     "id": "song-aaraadhanege-naayaka-neene",
-    "songNumber": "",
+    "songNumber": "482",
     "title": "Aaraadhanege Naayaka Neene",
     "kannadaTitle": "ಆರಾಧನೆಗೆ ನಾಯಕ ನೀನೇ",
     "type": "Worship",
     "tempo": 70,
-    "styleNumber": "46",
+    "styleNumber": "35",
     "chords": "Dm",
     "originalKey": "Dm",
     "category": "kannada",
@@ -48,11 +49,12 @@
     "createdAt": "2026-11-27T13:56:04.439Z",
     "kannadaLyrics": "Dm                C\nಆರಾಧನೆಗೆ ನಾಯಕ ನೀನೇ\nAm                 Dm\nಆರಾಧನೆಗೆ ಯೋಗ್ಯನು ನೀನೇ\nDm                 C\nಆರಾಧನೆಗೆ ಯಜಮಾನ ನೀನೇ\nAm                 Dm\nಆರಾಧನೆಗೆ ಅರಸನು ನೀನೇ\nF               C\nಜೀವಿಸುವ ಕಾಲವೆಲ್ಲಾ\nGm              Dm\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೆ\n\n  A#    C     Dm\n1. ಪರಿಶುದ್ಧ ದೇವರು ನೀನೇ\nA#    C     Dm\nಪರಿಶುದ್ಧ ಆರಾಧನೇ\nA#     C      Dm\nಪರಲೋಕದ ತಂದೆ ನೀನೇ\nA#    C     Dm\nಮಹಿಮೆಯ ಆರಾಧನೇ\nGm          C\nಮೊಣಕಾಲೂರಿ ಕೈಗಳನೆತ್ತಿ\nGm              A7\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೇ\n[2nd time: F C Dm]\n\n  A#     C       Dm\n2. ಭಕ್ತರ ಸ್ತೋತ್ರಕ್ಕೆ ಯೋಗ್ಯನೆ\nA#    C     Dm\nಆರಾಧನೇ ಆರಾಧನೇ\nA#     C        Dm\nದೂತರು ಆರಾಧಿಸುವ ಕರ್ತನೇ\nA#    C     Dm\nಆರಾಧನೇ ಆರಾಧನೇ\nGm              C\nಧ್ವಜ ಪ್ರಾಯನೆ ನೀನು ನನ್ನ ಇನಿಯನೆ\nGm              A7\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೇ\n[2nd time: F C Dm]\n\n  A#      C       Dm\n3. ನನಗಾಗಿ ಬಲಿಯಾದ ಯೇಸುವೇ\nA#     C      Dm\nದಿನವೆಲ್ಲಾ ಆರಾಧಿಸುವೇ\nA#     C       Dm\nಬೇಗನೆ ಬರಲಿರುವ ಯೇಸುವೇ\nA#     C      Dm\nಹರುಷದಿ ಆರಾಧಿಸುವೇ\nGm              C\nಅಭಿಷೇಕದಾತ್ಮನೇ ಆತ್ಮಪ್ರಿಯನೆ\nGm              A7\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೇ\n[2nd time: F C Dm]",
     "englishLyrics": "Dm                C\nAaraadhanege naayaka neene\nAm                 Dm\nAaraadhanege yogyanu neene\nDm                 C\nAaraadhanege yajamaana neene\nAm                 Dm\nAaraadhanege arasanu neene\nF               C\nJeevisuva kaalavellaa\nGm              Dm\nNinnanne aaraadhisuve\n\n  A#    C     Dm\n1. Parishuddha devaru neene\nA#    C     Dm\nParishuddha aaraadhane\nA#     C      Dm\nParalokada tande neene\nA#    C     Dm\nMahimeya aaraadhane\nGm          C\nMonakaaloori kaigalanetti\nGm              A7\nNinnanne aaraadhisuve\n[2nd time: F C Dm]\n\n  A#     C       Dm\n2. Bhaktara stotrakke yogyane\nA#    C     Dm\nAaraadhane aaraadhane\nA#     C        Dm\nDootaru aaraadhisuva kartane\nA#    C     Dm\nAaraadhane aaraadhane\nGm              C\nDhwaja praayane neenu nanna iniyane\nGm              A7\nNinnanne aaraadhisuve\n[2nd time: F C Dm]\n\n  A#      C       Dm\n3. Nanagaagi baliyaada Yesuve\nA#     C      Dm\nDinavellaa aaraadhisuve\nA#     C       Dm\nBegane baraliruva Yesuve\nA#     C      Dm\nHarushadi aaraadhisuve\nGm              C\nAbhishekadaatmane aatmapriyane\nGm              A7\nNinnanne aaraadhisuve\n[2nd time: F C Dm]",
-    "lyricsText": "Dm                C\nಆರಾಧನೆಗೆ ನಾಯಕ ನೀನೇ\nAm                 Dm\nಆರಾಧನೆಗೆ ಯೋಗ್ಯನು ನೀನೇ"
+    "lyricsText": "Dm                C\nಆರಾಧನೆಗೆ ನಾಯಕ ನೀನೇ\nAm                 Dm\nಆರಾಧನೆಗೆ ಯೋಗ್ಯನು ನೀನೇ\nDm                 C\nಆರಾಧನೆಗೆ ಯಜಮಾನ ನೀನೇ\nAm                 Dm\nಆರಾಧನೆಗೆ ಅರಸನು ನೀನೇ\nF               C\nಜೀವಿಸುವ ಕಾಲವೆಲ್ಲಾ\nGm              Dm\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೆ\n\n  A#    C     Dm\n1. ಪರಿಶುದ್ಧ ದೇವರು ನೀನೇ\nA#    C     Dm\nಪರಿಶುದ್ಧ ಆರಾಧನೇ\nA#     C      Dm\nಪರಲೋಕದ ತಂದೆ ನೀನೇ\nA#    C     Dm\nಮಹಿಮೆಯ ಆರಾಧನೇ\nGm          C\nಮೊಣಕಾಲೂರಿ ಕೈಗಳನೆತ್ತಿ\nGm              A7\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೇ\n[2nd time: F C Dm]\n\n  A#     C       Dm\n2. ಭಕ್ತರ ಸ್ತೋತ್ರಕ್ಕೆ ಯೋಗ್ಯನೆ\nA#    C     Dm\nಆರಾಧನೇ ಆರಾಧನೇ\nA#     C        Dm\nದೂತರು ಆರಾಧಿಸುವ ಕರ್ತನೇ\nA#    C     Dm\nಆರಾಧನೇ ಆರಾಧನೇ\nGm              C\nಧ್ವಜ ಪ್ರಾಯನೆ ನೀನು ನನ್ನ ಇನಿಯನೆ\nGm              A7\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೇ\n[2nd time: F C Dm]\n\n  A#      C       Dm\n3. ನನಗಾಗಿ ಬಲಿಯಾದ ಯೇಸುವೇ\nA#     C      Dm\nದಿನವೆಲ್ಲಾ ಆರಾಧಿಸುವೇ\nA#     C       Dm\nಬೇಗನೆ ಬರಲಿರುವ ಯೇಸುವೇ\nA#     C      Dm\nಹರುಷದಿ ಆರಾಧಿಸುವೇ\nGm              C\nಅಭಿಷೇಕದಾತ್ಮನೇ ಆತ್ಮಪ್ರಿಯನೆ\nGm              A7\nನಿನ್ನನ್ನೇ ಆರಾಧಿಸುವೇ\n[2nd time: F C Dm]",
+    "updatedAt": "2026-11-30T18:24:22.273Z"
   },
   {
     "id": "song-aaraadhaneyalli-bicchadantha",
-    "songNumber": "",
+    "songNumber": "2900",
     "title": "Aaraadhaneyalli Bicchadantha Bandhanavilla",
     "kannadaTitle": "ಆರಾಧನೆಯಲ್ಲಿ ಬಿಚ್ಚದಂಥ ಬಂಧನವಿಲ್ಲ",
     "type": "Praise",
@@ -65,23 +67,24 @@
     "createdAt": "2026-11-27T13:56:04.439Z",
     "kannadaLyrics": "Cm                      A#      Cm\nಆರಾಧನೆಯಲ್ಲಿ ಬಿಚ್ಚದಂಥ ಬಂಧನವಿಲ್ಲ\nCm                   A#      Cm\nಸ್ತುತಿಯಲ್ಲಿ ಬೀಳದಂಥ ಕೋಟೆಯಿಲ್ಲ\nCm                    A#       Cm\nಪ್ರಾರ್ಥನೆಯಲ್ಲಿ ಆಗದಂಥ ಕಾರ್ಯವಿಲ್ಲ\nCm                    D#   G   Cm\nನೀ ನಂಬಿದರೆ ನಡೆಯದ ಅದ್ಭುತವಿಲ್ಲ ||||2\n\nCm      F\nಬೇಡಿದರೆ ದೊರೆಯುವುದು\nG7       A#\nಹುಡುಕಿದರೆ ಸಿಕ್ಕುವುದು\nA#\nತಟ್ಟಿದರೆ ತೆರೆಯುವುದು\nD#        Cm\nಮುಚ್ಚಲ್ಪಟ್ಟ ಬಾಗಿಲು ||||2\n\n  Cm                     F          A#\n1. ಅಬ್ರಹಾಮನು ದೇವರಲ್ಲಿ ನಂಬಿಕೆಯಿಟ್ಟಾಗ\n                        Cm\nಪಾರಂಪರ್ಯ ಬಂಧನವೆಲ್ಲಾ ಮುರಿದೋಯಿತು ||2\nCm                        A#\nಇಸ್ರಾಯೇಲ್ ಮಕ್ಕಳು ಆರ್ಭಟಿಸಿ ಆರಾಧಿಸಿದಾಗ\n            Cm\nಯೆರಿಕೋ ಕೋಟೆ ಮುರಿದುಬಿತ್ತು ||2\n\n  Cm                  F         A#\n2. ಹನ್ನ ಕಣ್ಣೀರಿಂದ ಪ್ರಾರ್ಥಿಸಲು\n                      Cm\nಸಮುವೇಲ್ ಬಾಲಕನನ್ನು ಕೊಟ್ಟನು ದೇವ ||2\nCm                A#\nಎಲೀಷನ ಶಿಷ್ಯನ ಸಾಲಭಾರವ\n            Cm\nಎಣ್ಣೆಯಿಂದ ತೀರಿಸಿದ ಯೆಹೋವ ದೇವಾ ||2",
     "englishLyrics": "Cm                      A#      Cm\nAaraadhaneyalli bicchadantha bandhanavilla\nCm                   A#      Cm\nStutiyalli beeladantha koteyilla\nCm                    A#       Cm\nPraarthaneyalli aagadantha kaaryavilla\nCm                    D#   G   Cm\nNee nambidare nadeyada adbhutavilla ||||2\n\nCm      F\nBedidare doreyuvudu\nG7       A#\nHudukidare sikkuvudu\nA#\nTattidare tereyuvudu\nD#        Cm\nMuccalpatta baagilu ||||2\n\n  Cm                     F          A#\n1. Abrahamanu devaralli nambikeyittaaga\n                        Cm\nPaaramparya bandhanavellaa muridoyitu ||2\nCm                        A#\nIsraayel makkalu aarbhatisi aaraadhisidaaga\n            Cm\nYeriko kote muridubittu ||2\n\n  Cm                  F         A#\n2. Hanna kanneerinda praarthisalu\n                      Cm\nSamuvel baalakanannu kottanu deva ||2\nCm                A#\nEleeshana shishyana saalabhaarava\n            Cm\nEnneyinda teerisida Yehova devaa ||2",
-    "lyricsText": "Cm                      A#      Cm\nಆರಾಧನೆಯಲ್ಲಿ ಬಿಚ್ಚದಂಥ ಬಂಧನವಿಲ್ಲ\nCm                   A#      Cm\nಸ್ತುತಿಯಲ್ಲಿ ಬೀಳದಂಥ ಕೋಟೆಯಿಲ್ಲ"
+    "lyricsText": "Cm                      A#      Cm\nಆರಾಧನೆಯಲ್ಲಿ ಬಿಚ್ಚದಂಥ ಬಂಧನವಿಲ್ಲ\nCm                   A#      Cm\nಸ್ತುತಿಯಲ್ಲಿ ಬೀಳದಂಥ ಕೋಟೆಯಿಲ್ಲ\nCm                    A#       Cm\nಪ್ರಾರ್ಥನೆಯಲ್ಲಿ ಆಗದಂಥ ಕಾರ್ಯವಿಲ್ಲ\nCm                    D#   G   Cm\nನೀ ನಂಬಿದರೆ ನಡೆಯದ ಅದ್ಭುತವಿಲ್ಲ ||||2\n\nCm      F\nಬೇಡಿದರೆ ದೊರೆಯುವುದು\nG7       A#\nಹುಡುಕಿದರೆ ಸಿಕ್ಕುವುದು\nA#\nತಟ್ಟಿದರೆ ತೆರೆಯುವುದು\nD#        Cm\nಮುಚ್ಚಲ್ಪಟ್ಟ ಬಾಗಿಲು ||||2\n\n  Cm                     F          A#\n1. ಅಬ್ರಹಾಮನು ದೇವರಲ್ಲಿ ನಂಬಿಕೆಯಿಟ್ಟಾಗ\n                        Cm\nಪಾರಂಪರ್ಯ ಬಂಧನವೆಲ್ಲಾ ಮುರಿದೋಯಿತು ||2\nCm                        A#\nಇಸ್ರಾಯೇಲ್ ಮಕ್ಕಳು ಆರ್ಭಟಿಸಿ ಆರಾಧಿಸಿದಾಗ\n            Cm\nಯೆರಿಕೋ ಕೋಟೆ ಮುರಿದುಬಿತ್ತು ||2\n\n  Cm                  F         A#\n2. ಹನ್ನ ಕಣ್ಣೀರಿಂದ ಪ್ರಾರ್ಥಿಸಲು\n                      Cm\nಸಮುವೇಲ್ ಬಾಲಕನನ್ನು ಕೊಟ್ಟನು ದೇವ ||2\nCm                A#\nಎಲೀಷನ ಶಿಷ್ಯನ ಸಾಲಭಾರವ\n            Cm\nಎಣ್ಣೆಯಿಂದ ತೀರಿಸಿದ ಯೆಹೋವ ದೇವಾ ||2",
+    "updatedAt": "2026-11-30T18:25:49.380Z"
   },
   {
     "id": "song-03-aashrayavu-neene",
     "songNumber": "1770",
     "title": "Aashrayavu Neene Yesayya",
     "type": "Worship",
-    "tempo": 72,
-    "styleNumber": "42",
+    "tempo": 70,
+    "styleNumber": "35",
     "chords": "Em",
     "kannadaLyrics": "Em         D\nಆಶ್ರಯವು ನೀನೇ ಯೇಸಯ್ಯ\nC        D         Em\nನನಗಾಧಾರವು ನೀನೇ ಯೇಸಯ್ಯ ||2\nEm      D         C D   Em\nಆರಾಧನೆ ಆರಾಧನೆ ಆರಾಧನೆ -2\n\nEm                    D\n1. ನಿನ್ನಿಂದಾಗದ ಕಾರ್ಯವು ಒಂದೂ ಇಲ್ಲ\nC         D           Em\nನಿನ್ನಿಂದೆಲ್ಲವೂ ಸಾಧ್ಯವಯ್ಯ ||2\nEm             D\nಇದುವರೆಗೂ ನನ್ನ ನಡೆಸಿದ\nC         D         Em\nಎಬಿನೇಸರ್ ನೀವೇನಯ್ಯ ||2\n\nEm                 D\n2. ಕಷ್ಟದ ದಿನದಿ ನನ್ನಯ ಜೊತೆಗಾರನೆ\nC        D           Em\nನನ್ನ ಕಣ್ಣೀರಿನ ಸಮಯದಲ್ಲೂ ||2\nEm             D\nನನ್ನ ಕಾಣುವ ನನ್ನ ಒಡೆಯನೆ\nC         D         Em\nಎಲ್ ರೋಹಿ ನೀವೇನಯ್ಯ ||2\n\nEm                 D\n3. ನಿನ್ನ ಪ್ರೀತಿಯೇ ನನಗೆ ಸಾಕು ಅಯ್ಯ\nC        D           Em\nನಿನ್ನ ನೆರಳಲ್ಲೇ ಬದುಕುವೆನು ||2\nEm             D\nನನ್ನ ನಡೆಸುವ ನನ್ನ ಕುರುಬನೇ\nC         D         Em\nಯೆಹೋವಾ ರೋವಾ ನೀನೆ ||2",
     "englishLyrics": "Em         D\nAashrayavu Neene Yesayya\nC        D         Em\nNanagaadhaaraavu Neene Yesayya ||2\nEm      D         C D   Em\nAaradhane Aaradhane Aaradhane -2\n\nEm                    D\n1. Ninnindaagada kaaryavu ondoo illa\nC         D           Em\nNinnindellavoo saadhyavayya ||2\nEm             D\nIduvaregoo nanna nadesida\nC         D         Em\nEbinesar neeveenayya ||2\n\nEm                 D\n2. Kashtada dinadi nannaya jotegaarane\nC        D           Em\nNanna kanneerina samayadalloo ||2\nEm             D\nNanna kaanuva nanna odeyane\nC         D         Em\nEl Rohi neeveenayya ||2\n\nEm                 D\n3. Ninna preethiye nanage saaku ayyaa\nC        D           Em\nNinna neralalle badukuvenu ||2\nEm             D\nNanna nadesuva nanna kurubane\nC         D         Em\nYehova Roovaa neene ||2",
-    "lyricsText": "Em         D\nಆಶ್ರಯವು ನೀನೇ ಯೇಸಯ್ಯ\nC        D         Em\nನನಗಾಧಾರವು ನೀನೇ ಯೇಸಯ್ಯ ||2",
+    "lyricsText": "Em         D\nಆಶ್ರಯವು ನೀನೇ ಯೇಸಯ್ಯ\nC        D         Em\nನನಗಾಧಾರವು ನೀನೇ ಯೇಸಯ್ಯ ||2\nEm      D         C D   Em\nಆರಾಧನೆ ಆರಾಧನೆ ಆರಾಧನೆ -2\n\nEm                    D\n1. ನಿನ್ನಿಂದಾಗದ ಕಾರ್ಯವು ಒಂದೂ ಇಲ್ಲ\nC         D           Em\nನಿನ್ನಿಂದೆಲ್ಲವೂ ಸಾಧ್ಯವಯ್ಯ ||2\nEm             D\nಇದುವರೆಗೂ ನನ್ನ ನಡೆಸಿದ\nC         D         Em\nಎಬಿನೇಸರ್ ನೀವೇನಯ್ಯ ||2\n\nEm                 D\n2. ಕಷ್ಟದ ದಿನದಿ ನನ್ನಯ ಜೊತೆಗಾರನೆ\nC        D           Em\nನನ್ನ ಕಣ್ಣೀರಿನ ಸಮಯದಲ್ಲೂ ||2\nEm             D\nನನ್ನ ಕಾಣುವ ನನ್ನ ಒಡೆಯನೆ\nC         D         Em\nಎಲ್ ರೋಹಿ ನೀವೇನಯ್ಯ ||2\n\nEm                 D\n3. ನಿನ್ನ ಪ್ರೀತಿಯೇ ನನಗೆ ಸಾಕು ಅಯ್ಯ\nC        D           Em\nನಿನ್ನ ನೆರಳಲ್ಲೇ ಬದುಕುವೆನು ||2\nEm             D\nನನ್ನ ನಡೆಸುವ ನನ್ನ ಕುರುಬನೇ\nC         D         Em\nಯೆಹೋವಾ ರೋವಾ ನೀನೆ ||2",
     "lyricsImage": null,
     "createdAt": "2026-11-12T13:56:42.295Z",
     "category": "kannada",
-    "updatedAt": "2026-11-19T10:38:34.920Z",
+    "updatedAt": "2026-11-30T18:26:39.686Z",
     "originalKey": "Em",
     "kannadaTitle": "ಆಶ್ರಯವು ನೀನೇ ಯೇಸಯ್ಯ"
   },
