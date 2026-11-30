@@ -11,7 +11,8 @@ import {
   isMinorKey,
   detectSongKey,
   shouldUseFlatScale,
-  getKannadaTitle
+  getKannadaTitle,
+  getSearchScore
 } from '../utils/musicTransposer';
 
 // Major and Minor Key lists supporting standard worship keys and enharmonics
@@ -238,28 +239,28 @@ export default function StageView({
   };
 
   // Filter songs for search dropdown based on search query AND dropdown type filter [ Worship ] [ Praise ]
-  // Sorted strictly: First A-Z Kannada songs, then English songs A-Z
+  // Uses relevance scoring: exact song number, title prefix, word match, then hook
+  const trimmedDropdownSearch = searchQuery.trim();
   const filteredDropdownSongs = allSongs
-    .filter(s => {
-      const q = searchQuery.toLowerCase().trim();
-      const matchesSearch = 
-        !q ||
-        s.title?.toLowerCase().includes(q) ||
-        (s.kannadaTitle && s.kannadaTitle.toLowerCase().includes(q)) ||
-        (s.songNumber && String(s.songNumber).includes(q)) ||
-        (s.chords && s.chords.toLowerCase().includes(q)) ||
-        (s.englishLyrics && s.englishLyrics.toLowerCase().includes(q)) ||
-        (s.kannadaLyrics && s.kannadaLyrics.includes(q)) ||
-        (s.lyricsText && s.lyricsText.toLowerCase().includes(q));
+    .map(s => ({
+      song: s,
+      score: trimmedDropdownSearch ? getSearchScore(s, trimmedDropdownSearch) : 1
+    }))
+    .filter(({ song: s, score }) => {
+      if (score === 0) return false;
       const matchesType = dropdownTypeFilter === 'ALL' || s.type === dropdownTypeFilter;
-      return matchesSearch && matchesType;
+      return matchesType;
     })
     .sort((a, b) => {
-      const aIsEng = a.category === 'english' || a.id?.includes('way-maker') || a.id?.includes('10000');
-      const bIsEng = b.category === 'english' || b.id?.includes('way-maker') || b.id?.includes('10000');
+      if (trimmedDropdownSearch && b.score !== a.score) {
+        return b.score - a.score;
+      }
+      const aIsEng = a.song.category === 'english' || a.song.id?.includes('way-maker') || a.song.id?.includes('10000');
+      const bIsEng = b.song.category === 'english' || b.song.id?.includes('way-maker') || b.song.id?.includes('10000');
       if (aIsEng !== bIsEng) return aIsEng ? 1 : -1;
-      return a.title.localeCompare(b.title, undefined, { sensitivity: 'base' });
-    });
+      return (a.song.kannadaTitle || a.song.title).localeCompare(b.song.kannadaTitle || b.song.title, undefined, { sensitivity: 'base' });
+    })
+    .map(({ song }) => song);
 
   const kannadaDropdownSongs = filteredDropdownSongs.filter(s => !(s.category === 'english' || s.id?.includes('way-maker') || s.id?.includes('10000')));
   const englishDropdownSongs = filteredDropdownSongs.filter(s => (s.category === 'english' || s.id?.includes('way-maker') || s.id?.includes('10000')));

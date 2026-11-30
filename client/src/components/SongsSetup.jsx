@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 import { getSongs, createSong, updateSong, deleteSong } from '../services/api';
 import { socket } from '../services/socket';
-import { getKannadaTitle, isChordLine } from '../utils/musicTransposer';
+import { getKannadaTitle, isChordLine, getSearchScore } from '../utils/musicTransposer';
 
 const QUICK_KEYS = ['Em', 'Cm', 'Gm', 'Dm', 'Am', 'G', 'D', 'C', 'F', 'A', 'E', 'Bb'];
 
@@ -411,22 +411,15 @@ export default function SongsSetup({ onBack }) {
     }
   };
 
-  // Filter and sort songs: First A-Z Kannada songs, then English songs A-Z
+  // Filter and sort songs using relevance scoring (Title / Number first, then Hook)
+  const trimmedSearch = search.trim();
   const filteredSongs = songs
-    .filter(s => {
-      const q = search.toLowerCase().trim();
-      const matchesSearch = 
-        !q ||
-        s.title?.toLowerCase().includes(q) ||
-        (s.kannadaTitle && s.kannadaTitle.toLowerCase().includes(q)) ||
-        (s.songNumber && String(s.songNumber).toLowerCase().includes(q.replace('#', ''))) ||
-        (s.chords && s.chords.toLowerCase().includes(q)) ||
-        (s.styleNumber && s.styleNumber.toLowerCase().includes(q)) ||
-        (s.englishLyrics && s.englishLyrics.toLowerCase().includes(q)) ||
-        (s.kannadaLyrics && s.kannadaLyrics.includes(q)) ||
-        (s.lyricsText && s.lyricsText.toLowerCase().includes(q));
-      
-      if (!matchesSearch) return false;
+    .map(s => ({
+      song: s,
+      score: trimmedSearch ? getSearchScore(s, trimmedSearch) : 1
+    }))
+    .filter(({ song: s, score }) => {
+      if (score === 0) return false;
       if (filterType === 'ALL') return true;
       if (filterType === 'Praise') return s.type === 'Praise';
       if (filterType === 'Worship') return s.type === 'Worship';
@@ -435,11 +428,17 @@ export default function SongsSetup({ onBack }) {
       return true;
     })
     .sort((a, b) => {
-      const aIsEng = a.category === 'english' || a.id?.includes('way-maker') || a.id?.includes('10000');
-      const bIsEng = b.category === 'english' || b.id?.includes('way-maker') || b.id?.includes('10000');
+      // When searching, sort by highest relevance match first
+      if (trimmedSearch && b.score !== a.score) {
+        return b.score - a.score;
+      }
+      // When not searching or scores are tied, sort Kannada songs first, then English A-Z
+      const aIsEng = a.song.category === 'english' || a.song.id?.includes('way-maker') || a.song.id?.includes('10000');
+      const bIsEng = b.song.category === 'english' || b.song.id?.includes('way-maker') || b.song.id?.includes('10000');
       if (aIsEng !== bIsEng) return aIsEng ? 1 : -1;
-      return a.title.localeCompare(b.title, undefined, { sensitivity: 'base' });
-    });
+      return (a.song.kannadaTitle || a.song.title).localeCompare(b.song.kannadaTitle || b.song.title, undefined, { sensitivity: 'base' });
+    })
+    .map(({ song }) => song);
 
   const kannadaLibrarySongs = filteredSongs.filter(s => !(s.category === 'english' || s.id?.includes('way-maker') || s.id?.includes('10000')));
   const englishLibrarySongs = filteredSongs.filter(s => (s.category === 'english' || s.id?.includes('way-maker') || s.id?.includes('10000')));

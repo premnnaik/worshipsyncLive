@@ -159,3 +159,57 @@ export function getKannadaTitle(song) {
   }
   return null;
 }
+
+// Check if any word in text starts with prefix (word boundary matching)
+export function hasWordStartingWith(text, prefix) {
+  if (!text || !prefix) return false;
+  return text.toLowerCase().split(/[\s,.:;!?'"()|/-]+/).some(w => w.startsWith(prefix.toLowerCase()));
+}
+
+// High-precision search scoring engine for church songs
+export function getSearchScore(s, q) {
+  if (!s || !q) return 1;
+  const qLower = q.toLowerCase().trim();
+  if (!qLower) return 1;
+  const numClean = qLower.replace(/^#/, '');
+
+  // 1. Exact song number match (Top priority: e.g. "6818", "702")
+  if (s.songNumber && String(s.songNumber).trim() === numClean) return 100;
+
+  // 2. Song number prefix match
+  if (s.songNumber && String(s.songNumber).trim().startsWith(numClean) && numClean.length >= 2) return 90;
+
+  const titleLower = (s.title || '').toLowerCase();
+  const kannadaTitle = (s.kannadaTitle || '').toLowerCase();
+
+  // 3. Title starts with query (Highest title relevance: e.g. "saa" -> "Saaguttiruva...")
+  if (titleLower.startsWith(qLower) || kannadaTitle.startsWith(qLower)) return 80;
+
+  // 4. Any word in Title starts with query (e.g. "Nee Maatra Saaku" matches "saa")
+  if (hasWordStartingWith(titleLower, qLower) || hasWordStartingWith(kannadaTitle, qLower)) return 70;
+
+  // 5. Title contains query
+  if (titleLower.includes(qLower) || kannadaTitle.includes(qLower)) return 60;
+
+  // 6. Chords / Key match (e.g. "Gm", "Em")
+  if (s.chords && s.chords.toLowerCase() === qLower) return 50;
+  if (s.originalKey && s.originalKey.toLowerCase() === qLower) return 50;
+
+  // 7. Style number match
+  if (s.styleNumber && String(s.styleNumber).trim() === qLower) return 50;
+
+  // 8. Hook / First lyrics line has a word starting with query
+  const firstKan = (s.kannadaLyrics || '').split('\n').map(l => l.trim()).find(l => l && !isChordLine(l) && !(l.startsWith('[') && l.endsWith(']'))) || '';
+  const firstEng = (s.englishLyrics || '').split('\n').map(l => l.trim()).find(l => l && !isChordLine(l) && !(l.startsWith('[') && l.endsWith(']'))) || '';
+  if (hasWordStartingWith(firstEng, qLower) || hasWordStartingWith(firstKan, qLower)) return 40;
+
+  // 9. Deep lyrics match - ONLY for specific queries of at least 4 letters where a word starts with query
+  // (Prevents short 2-3 letter words like "saa", "ye", "nin" from matching random verses across the whole database)
+  if (qLower.length >= 4) {
+    if (hasWordStartingWith(s.englishLyrics, qLower) || hasWordStartingWith(s.kannadaLyrics, qLower)) {
+      return 20;
+    }
+  }
+
+  return 0;
+}
