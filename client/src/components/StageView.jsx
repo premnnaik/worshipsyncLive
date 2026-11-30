@@ -247,7 +247,10 @@ export default function StageView({
         s.title?.toLowerCase().includes(q) ||
         (s.kannadaTitle && s.kannadaTitle.toLowerCase().includes(q)) ||
         (s.songNumber && String(s.songNumber).includes(q)) ||
-        (s.chords && s.chords.toLowerCase().includes(q));
+        (s.chords && s.chords.toLowerCase().includes(q)) ||
+        (s.englishLyrics && s.englishLyrics.toLowerCase().includes(q)) ||
+        (s.kannadaLyrics && s.kannadaLyrics.includes(q)) ||
+        (s.lyricsText && s.lyricsText.toLowerCase().includes(q));
       const matchesType = dropdownTypeFilter === 'ALL' || s.type === dropdownTypeFilter;
       return matchesSearch && matchesType;
     })

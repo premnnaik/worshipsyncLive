@@ -55,24 +55,27 @@ export function shouldUseFlatScale(keyStr) {
   return FLAT_ROOTS.has(rootUpper);
 }
 
-// Transpose a single chord token, e.g. "G" -> "C", "Am" -> "Dm", "D/F#" -> "G/B", "Esus/E7" -> "Gsus/G7"
+// Transpose a single chord token, e.g. "G" -> "C", "Am" -> "Dm", "D/F#" -> "G/B", "Esus/E7" -> "Gsus/G7", "Gm / G" -> "Cm / C"
 export function transposeChordToken(token, semitones, preferFlats = false) {
+  if (!token || typeof token !== 'string') return token;
   if (semitones === 0) return token;
 
-  // Handle slash chords and compound/alternate chords (e.g. "D/F#" or "Esus/E7")
+  // Handle slash chords and compound/alternate chords (e.g. "D/F#" or "Esus/E7" or "Gm / G")
   if (token.includes('/')) {
     const parts = token.split('/');
+    const separator = token.includes(' / ') ? ' / ' : (token.includes(' /') ? ' /' : (token.includes('/ ') ? '/ ' : '/'));
     const transposedParts = parts.map(part => {
-      const match = part.match(/^([A-G][#b]?)(.*)$/i);
-      if (!match) return part;
+      const p = part.trim();
+      const match = p.match(/^([A-G][#b]?)(.*)$/i);
+      if (!match) return p;
       const [, root, ext] = match;
       const rootIdx = getNoteIndex(root);
-      if (rootIdx === -1) return part;
+      if (rootIdx === -1) return p;
       const scale = preferFlats ? FLAT_SCALE : SHARP_SCALE;
       const newRootIdx = (rootIdx + semitones + 120) % 12;
       return scale[newRootIdx] + ext;
     });
-    return transposedParts.join('/');
+    return transposedParts.join(separator);
   }
 
   const match = token.match(/^([A-G][#b]?)(.*)$/i);
@@ -86,7 +89,7 @@ export function transposeChordToken(token, semitones, preferFlats = false) {
   return scale[newRootIdx] + ext;
 }
 
-// Check if a line is composed purely of chords (including slash and alternate chords like Esus/E7, D/F#)
+// Check if a line is composed purely of chords (including slash and alternate chords like Esus/E7, D/F#, Gm / G)
 const CHORD_TOKEN_REGEX = /^[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*(?:\/[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*)?$/i;
 
 export function isChordLine(line) {
@@ -94,7 +97,9 @@ export function isChordLine(line) {
   if (!trimmed) return false;
   if (/[^\x00-\x7F]/.test(trimmed)) return false; // Non-ASCII (Kannada, Telugu, Hindi, etc.)
   if (/[[\].,!?|:;]/.test(trimmed)) return false;
-  const tokens = trimmed.split(/\s+/);
+  // Normalize whitespace around slashes (e.g. "Gm / G" -> "Gm/G")
+  const normalized = trimmed.replace(/\s*\/\s*/g, '/');
+  const tokens = normalized.split(/\s+/);
   return tokens.every(token => CHORD_TOKEN_REGEX.test(token));
 }
 
@@ -105,8 +110,8 @@ export function transposeChordLine(line, semitones, targetKeyOrPreferFlats = fal
     ? targetKeyOrPreferFlats
     : shouldUseFlatScale(targetKeyOrPreferFlats);
 
-  // Match chord tokens including slash/alternate chords
-  const regex = /([A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*(?:\/[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*)?)/gi;
+  // Match chord tokens including slash/alternate chords (with optional spaces around slash)
+  const regex = /([A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*(?:\s*\/\s*[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*)?)/gi;
   return line.replace(regex, (chord) => {
     return transposeChordToken(chord, semitones, preferFlats);
   });

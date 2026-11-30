@@ -360,10 +360,14 @@ export default function SongsSetup({ onBack }) {
         : autoK
     ).trim();
 
-    // Primary title (ALWAYS guaranteed to be non-empty so saving never fails):
+    // Primary title (guarantee English transliteration if available, so searching by English always works):
+    const existingEnglishTitle = (editingSong && editingSong.title && /[a-zA-Z]/.test(editingSong.title))
+      ? editingSong.title
+      : '';
     const finalTitle = (
+      existingEnglishTitle ||
+      (category === 'kannada' ? (autoE || custom || autoK) : (custom || autoE || autoK)) ||
       custom ||
-      (category === 'kannada' ? (autoK || autoE) : (autoE || autoK)) ||
       autoK ||
       autoE ||
       cleanImgTitle ||
@@ -393,9 +397,11 @@ export default function SongsSetup({ onBack }) {
       if (editingSong) {
         const updated = await updateSong(editingSong.id, payload);
         setSongs(prev => prev.map(s => s.id === updated.id ? updated : s));
+        setPreviewSong(updated);
       } else {
         const created = await createSong(payload);
         setSongs(prev => [created, ...prev.filter(s => s.id !== created.id)]);
+        setPreviewSong(created);
       }
       resetForm();
     } catch (err) {
@@ -411,11 +417,14 @@ export default function SongsSetup({ onBack }) {
       const q = search.toLowerCase().trim();
       const matchesSearch = 
         !q ||
-        s.title.toLowerCase().includes(q) ||
+        s.title?.toLowerCase().includes(q) ||
         (s.kannadaTitle && s.kannadaTitle.toLowerCase().includes(q)) ||
         (s.songNumber && String(s.songNumber).toLowerCase().includes(q.replace('#', ''))) ||
         (s.chords && s.chords.toLowerCase().includes(q)) ||
-        (s.styleNumber && s.styleNumber.toLowerCase().includes(q));
+        (s.styleNumber && s.styleNumber.toLowerCase().includes(q)) ||
+        (s.englishLyrics && s.englishLyrics.toLowerCase().includes(q)) ||
+        (s.kannadaLyrics && s.kannadaLyrics.includes(q)) ||
+        (s.lyricsText && s.lyricsText.toLowerCase().includes(q));
       
       if (!matchesSearch) return false;
       if (filterType === 'ALL') return true;

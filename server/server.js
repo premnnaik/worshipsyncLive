@@ -121,7 +121,8 @@ const io = new Server(httpServer, {
 function isChordLine(line) {
   const t = line.trim();
   if (!t || /[^\x00-\x7F]/.test(t) || /[[\].,!?|:;]/.test(t)) return false;
-  return t.split(/\s+/).every(tok => /^[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*(?:\/[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*)?$/i.test(tok));
+  const normalized = t.replace(/\s*\/\s*/g, '/');
+  return normalized.split(/\s+/).every(tok => /^[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*(?:\/[A-G][#b]?(?:m|min|maj|dim|aug|sus|add)?[0-9]*)?$/i.test(tok));
 }
 
 function extractFirstLyricsLine(text) {
@@ -261,9 +262,14 @@ app.put('/api/songs/:id', (req, res) => {
     ? String(title).trim() 
     : (existing.title || (newKannadaTitle || `Song #${existing.songNumber || index + 1}`));
 
+  // Preserve existing English title if the incoming title is Kannada but existing was English:
+  const finalTitle = (existing.title && /[a-zA-Z]/.test(existing.title) && !/[a-zA-Z]/.test(cleanTitle))
+    ? existing.title
+    : cleanTitle;
+
   songs[index] = {
     ...existing,
-    title: cleanTitle,
+    title: finalTitle,
     kannadaTitle: newKannadaTitle || (newCat === 'kannada' ? cleanTitle : ''),
     songNumber: songNumber !== undefined ? String(songNumber).trim() : existing.songNumber,
     type: type !== undefined ? (type === 'Praise' ? 'Praise' : 'Worship') : existing.type,
